@@ -3,31 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="文化寻迹在线演示，浏览古籍原文和三维文化资产。">
-  <title>文化寻迹 · 在线演示</title>
-  <style>
-    :root { color: #242a2c; background: #fbf8f2; font-family: "Microsoft YaHei", sans-serif; }
-    body {
-      display: grid; min-height: 100svh; margin: 0; place-items: center;
-      background: linear-gradient(#8b735715 1px, transparent 1px),
-        linear-gradient(90deg, #8b735715 1px, transparent 1px);
-      background-size: 10px 10px;
-    }
-    main { width: min(32rem, calc(100% - 5rem)); padding: 3rem 1.45rem; text-align: center; border: 1px solid #c4a785; border-radius: .5rem; background: #fffaf3ed; box-shadow: 0 10px 40px #44221814; }
-    h1 { margin: 0; font: 720 clamp(2.2rem, 10vw, 4.25rem)/1.25 "Songti SC", "Noto Serif SC", SimSun, serif; letter-spacing: .08em; }
-    p { margin: 1.1rem 0 1.65rem; color: #514b46; line-height: 1.7; }
-    a { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 1.2rem; border: 1px solid #844438; border-radius: .34rem; background: linear-gradient(155deg, #a65744, #652c25); box-shadow: inset 0 0 0 2px #f8dbab38; color: #fffaf2; font-weight: 650; text-decoration: none; }
-    a:hover { background: linear-gradient(155deg, #ad5a46, #74382e); }
-    a:focus-visible { outline: 2px solid #934d3b; outline-offset: 3px; }
-    .visit-note { margin: .9rem 0 0; font-size: .875rem; }
-  </style>
+  <meta name="description" content="文化寻迹公开展示。检索古籍原文、浏览文化展品和考据档案。">
+  <title>文化寻迹</title>
+  <link rel="stylesheet" href="./museum.css">
+  <script type="module" src="./museum.js"></script>
 </head>
 <body>
+  <header class="masthead">
+    <a class="brand" href="./"><span aria-hidden="true">文</span>文化寻迹</a>
+    <nav aria-label="站内导航"><a href="#books">古籍资源</a><a href="#exhibits">文化展品</a></nav>
+  </header>
   <main>
-    <h1>文化寻迹</h1>
-    <p>检索古籍原文，探索文化纹样与三维展品。</p>
-    <a href="https://wr6pqjbn-3082.jpe1.devtunnels.ms/">进入演示站</a>
-    <p class="visit-note">首次访问如出现 Microsoft 提示，点击 Continue 即可继续。</p>
+    <section class="hero">
+      <h1>文化寻迹</h1>
+      <p>从古籍原文发现文化线索，探索器物、纹样与工艺。</p>
+      <form id="search" role="search">
+        <label class="sr-only" for="query">检索古籍</label>
+        <input id="query" placeholder="试试柘蚕、织锦或茶" type="search" name="q">
+        <button type="submit">检索原文 <span aria-hidden="true">→</span></button>
+      </form>
+    </section>
+    <section id="exhibits" class="section">
+      <header class="section-header"><h2>文化展品</h2></header>
+      <div id="gallery" class="gallery"><p>正在载入展品…</p></div>
+    </section>
+    <section id="books" class="section">
+      <header class="section-header"><h2>古籍资源</h2><p id="result" role="status"></p></header>
+      <div id="catalog"><p>正在载入古籍…</p></div>
+    </section>
   </main>
+  <dialog id="archive" aria-label="文化档案"><article>
+    <form method="dialog"><button class="close" aria-label="关闭档案">×</button></form>
+    <div id="dossier"></div>
+  </article></dialog>
+  <footer>文化寻迹 · 公开展示</footer>
 </body>
 </html>
