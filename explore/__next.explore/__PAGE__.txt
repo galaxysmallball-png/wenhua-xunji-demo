@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"static/chunks/1847-675ce9aabb6f4b26.js"
+3:"static/chunks/14-25829a63ad58e2ff.js"
+4:"static/chunks/app/layout-2b7dd4ae09fef251.js"
+5:I[6330,["1847","$2","14","$3","7177","$4"],"Navigation"]
+6:"WorkspaceBackdrop"
+7:I[9522,["1847","$2","14","$3","7177","$4"],"$6"]
+8:I[1698,[],""]
+9:I[8240,[],""]
+10:"static/chunks/app/explore/page-65360fb6a3acac48.js"
+11:I[1847,["1847","$2","5314","$10"],""]
+12:"PublicExploreWorkbench"
+13:I[927,["1847","$2","5314","$10"],"$12"]
+14:I[9755,[],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[9755,[],"$18"]
+1a:"MetadataBoundary"
+1b:I[9755,[],"$1a"]
+:HL["/wenhua-xunji-demo/_next/static/css/917aca1d7e7a33e3.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/72704c2fbcc34ad8.css","style"]
+b:X
+e:X
+e:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","section",null,{"className":"desk-hero","aria-labelledby":"desk-title","children":[["$","div",null,{"className":"desk-frame","aria-hidden":"true","children":[["$","span",null,{}],["$","span",null,{}],["$","span",null,{}],["$","span",null,{}]]}],["$","div",null,{"className":"desk-hero-copy","children":[["$","h1",null,{"id":"desk-title","children":[["$","span",null,{"className":"desk-title-motif","aria-hidden":"true","children":["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M3 20V4h18v16H8V9h8v6h-4v-3"}]}]}],"文化探索工作台"]}],["$","p",null,{"children":"从古籍原文中寻找少见的器物、工艺与纹样，整理成可追溯的文化档案。"}]]}],["$","div",null,{"className":"desk-search","id":"quick-search","children":[["$","form",null,{"action":"/wenhua-xunji-demo/explore/#research-results","role":"search","aria-label":"古籍关键词检索","children":[["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":[["$","circle",null,{"cx":"10.5","cy":"10.5","r":"6.5"}],["$","path",null,{"d":"m16 16 4 4"}]]}],["$","label",null,{"htmlFor":"desk-query","className":"sr-only","children":"古籍检索关键词"}],["$","input","",{"id":"desk-query","name":"q","type":"search","defaultValue":"","placeholder":"输入关键词，例如「纺丝」","maxLength":500,"enterKeyHint":"search","required":true}],["$","button",null,{"className":"primary-button","type":"submit","children":["检索 ",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"m9 6 6 6-6 6"}]}]]}]]}],["$","div",null,{"className":"desk-suggestions","children":[["$","span",null,{"children":"探索关键词"}],[["$","$L11","柘蠶",{"prefetch":false,"href":"/explore?q=%E6%9F%98%E8%A0%B6#research-results","children":"柘蚕饲养"}],["$","$L11","紡絲",{"prefetch":false,"href":"/explore?q=%E7%B4%A1%E7%B5%B2#research-results","children":"丝织工艺"}],["$","$L11","椒薑桂",{"prefetch":false,"href":"/explore?q=%E6%A4%92%E8%96%91%E6%A1%82#research-results","children":"椒姜桂煮茶"}]]]}]]}]]}],["$","$L13","[\"\",\"\"]",{"initialIntent":"","initialResults":null,"categories":["史書","地方志","地理","工藝典籍","歲時風物","營造典籍","編年史","茶書","農書","遊記","類書"],"reference":{"term":"柘蠶","documentId":"manshu-siku-vol07-571042","title":"蠻書","volume":"卷七","originalText":"蠻地無桑悉養柘蠶"}}]],[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/72704c2fbcc34ad8.css","precedence":"next"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$b"}}]]
+c:[["children",{"s":"explore","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/917aca1d7e7a33e3.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳到正文"}],["$","$L5",null,{}],["$","main",null,{"id":"main","className":"shell page-content","children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"文化探索工作台 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"检索古籍原文，发现文化元素，保存可追溯的数字资产。"}]]}]}],null]}],null]}],"p":"$@1c","v":null,"s":"$b"}},"a":"$@1d","u":"$@1e","b":"uNQV-YxYrTky-9nnWyj7t"}
+16:null
+b:300
+1e:true
+b:C
+1d:0
+d:"$undefined"
+a:"$undefined"
+1c:"$undefined"
+17:"$undefined"

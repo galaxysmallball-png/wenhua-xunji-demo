@@ -1,0 +1,38 @@
+1:"$Sreact.fragment"
+2:"static/chunks/1847-675ce9aabb6f4b26.js"
+3:"static/chunks/14-25829a63ad58e2ff.js"
+4:"static/chunks/app/layout-2b7dd4ae09fef251.js"
+5:I[6330,["1847","$2","14","$3","7177","$4"],"Navigation"]
+6:"WorkspaceBackdrop"
+7:I[9522,["1847","$2","14","$3","7177","$4"],"$6"]
+8:I[1698,[],""]
+9:I[8240,[],""]
+f:I[9755,[],"OutletBoundary"]
+10:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[9755,[],"$12"]
+15:"MetadataBoundary"
+16:I[9755,[],"$15"]
+18:I[1418,[],"default",1]
+:HL["/wenhua-xunji-demo/_next/static/css/917aca1d7e7a33e3.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/391a609c1cffb820.css","style"]
+b:X
+d:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Le",[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/391a609c1cffb820.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":false,"v":null}}]]
+c:[["children",{"s":"pattern-lab","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qd"}]]
+a:[["children",{"s":"workshop","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
+0:{"P":null,"c":["","workshop","pattern-lab",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/917aca1d7e7a33e3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳到正文"}],["$","$L5",null,{}],["$","main",null,{"id":"main","className":"shell page-content","children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":"$L17"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$18",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"uNQV-YxYrTky-9nnWyj7t"}
+19:"static/chunks/456ca7e3-5f67106497c8070d.js"
+1a:"static/chunks/1104-ccbe79c5a1293c40.js"
+1b:"static/chunks/8758-208352618e17c120.js"
+1c:"static/chunks/7238-f205534a489dfeec.js"
+1d:"static/chunks/507-5a232475a98ddbdd.js"
+1e:"static/chunks/app/workshop/pattern-lab/page-607255e8b25a46da.js"
+1f:I[1847,["8847","$19","1847","$2","1104","$1a","8758","$1b","7238","$1c","507","$1d","4493","$1e"],""]
+20:"PublicPatternLab"
+21:I[507,["8847","$19","1847","$2","1104","$1a","8758","$1b","7238","$1c","507","$1d","4493","$1e"],"$20"]
+b:C
+e:["$","article",null,{"className":"needle-case-exhibit pattern-lab-page","children":[["$","header",null,{"className":"needle-case-heading","children":[["$","$L1f",null,{"prefetch":false,"className":"needle-case-back","href":"/workshop","children":[["$","span",null,{"aria-hidden":"true","children":"←"}],"数字工坊"]}],["$","div",null,{"className":"needle-case-title-row","children":[["$","div",null,{"children":[["$","p",null,{"className":"needle-case-period","children":"云南出土青铜器"}],["$","h1",null,{"children":"青铜纹样研究台"}]]}],["$","p",null,{"className":"needle-case-provenance","children":"六组织物标本"}]]}]]}],["$","$10",null,{"children":["$","$L21",null,{}]}]]}]
+14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+11:null
+17:[["$","title","0",{"children":"云南青铜纹样研究台 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"观察源自云南出土青铜器的六组织物纹样标本，对照平面、曲面与考古出处。"}]]
