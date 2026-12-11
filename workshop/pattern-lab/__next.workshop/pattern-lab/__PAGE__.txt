@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
 2:"static/chunks/1847-675ce9aabb6f4b26.js"
 3:"static/chunks/14-25829a63ad58e2ff.js"
-4:"static/chunks/app/layout-2b7dd4ae09fef251.js"
+4:"static/chunks/app/layout-e50c43572ecc1881.js"
 5:I[6330,["1847","$2","14","$3","7177","$4"],"Navigation"]
 6:"WorkspaceBackdrop"
 7:I[9522,["1847","$2","14","$3","7177","$4"],"$6"]
@@ -9,36 +9,37 @@
 9:I[8240,[],""]
 12:"static/chunks/456ca7e3-5f67106497c8070d.js"
 13:"static/chunks/1104-ccbe79c5a1293c40.js"
-14:"static/chunks/8758-208352618e17c120.js"
-15:"static/chunks/7238-f205534a489dfeec.js"
-16:"static/chunks/507-5a232475a98ddbdd.js"
-17:"static/chunks/app/workshop/pattern-lab/page-607255e8b25a46da.js"
-18:I[1847,["8847","$12","1847","$2","1104","$13","8758","$14","7238","$15","507","$16","4493","$17"],""]
-19:"$Sreact.suspense"
-1a:"PublicPatternLab"
-1b:I[507,["8847","$12","1847","$2","1104","$13","8758","$14","7238","$15","507","$16","4493","$17"],"$1a"]
-1c:I[9755,[],"OutletBoundary"]
-1f:"ViewportBoundary"
-20:I[9755,[],"$1f"]
-21:"MetadataBoundary"
-22:I[9755,[],"$21"]
-:HL["/wenhua-xunji-demo/_next/static/css/917aca1d7e7a33e3.css","style"]
+14:"static/chunks/7005-c1e8677116f66577.js"
+15:"static/chunks/6780-27368778756156dc.js"
+16:"static/chunks/2350-86bb898bd5220a7c.js"
+17:"static/chunks/507-913558c44f38b90c.js"
+18:"static/chunks/app/workshop/pattern-lab/page-62fd4627012aa54a.js"
+19:I[1847,["8847","$12","1847","$2","1104","$13","7005","$14","6780","$15","2350","$16","507","$17","4493","$18"],""]
+1a:"$Sreact.suspense"
+1b:"PublicPatternLab"
+1c:I[507,["8847","$12","1847","$2","1104","$13","7005","$14","6780","$15","2350","$16","507","$17","4493","$18"],"$1b"]
+1d:I[9755,[],"OutletBoundary"]
+20:"ViewportBoundary"
+21:I[9755,[],"$20"]
+22:"MetadataBoundary"
+23:I[9755,[],"$22"]
+:HL["/wenhua-xunji-demo/_next/static/css/ff3a8209cf63b46c.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/391a609c1cffb820.css","style"]
 b:X
 e:X
 e:C
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"needle-case-exhibit pattern-lab-page","children":[["$","header",null,{"className":"needle-case-heading","children":[["$","$L18",null,{"prefetch":false,"className":"needle-case-back","href":"/workshop","children":[["$","span",null,{"aria-hidden":"true","children":"←"}],"数字工坊"]}],["$","div",null,{"className":"needle-case-title-row","children":[["$","div",null,{"children":[["$","p",null,{"className":"needle-case-period","children":"云南出土青铜器"}],["$","h1",null,{"children":"青铜纹样研究台"}]]}],["$","p",null,{"className":"needle-case-provenance","children":"六组织物标本"}]]}]]}],["$","$19",null,{"children":["$","$L1b",null,{}]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/391a609c1cffb820.css","precedence":"next"}]],["$","$L1c",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]]}],"p":"$@1e","v":null,"s":"$b"}}]]
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"needle-case-exhibit pattern-lab-page","children":[["$","header",null,{"className":"needle-case-heading","children":[["$","$L19",null,{"prefetch":false,"className":"needle-case-back","href":"/workshop","children":[["$","span",null,{"aria-hidden":"true","children":"←"}],"数字工坊"]}],["$","div",null,{"className":"needle-case-title-row","children":[["$","div",null,{"children":[["$","p",null,{"className":"needle-case-period","children":"云南出土青铜器"}],["$","h1",null,{"children":"青铜纹样研究台"}]]}],["$","p",null,{"className":"needle-case-provenance","children":"六组织物标本"}]]}]]}],["$","$1a",null,{"children":["$","$L1c",null,{}]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/391a609c1cffb820.css","precedence":"next"}]],["$","$L1d",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}],"p":"$@1f","v":null,"s":"$b"}}]]
 f:[["children",{"s":"pattern-lab","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
 c:[["children",{"s":"workshop","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/917aca1d7e7a33e3.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳到正文"}],["$","$L5",null,{}],["$","main",null,{"id":"main","className":"shell page-content","children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"云南青铜纹样研究台 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"观察源自云南出土青铜器的六组织物纹样标本，对照平面、曲面与考古出处。"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$b"}},"a":"$@24","u":"$@25","b":"uNQV-YxYrTky-9nnWyj7t"}
-1d:null
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/ff3a8209cf63b46c.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳到正文"}],["$","$L5",null,{}],["$","main",null,{"id":"main","className":"shell page-content","children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"云南青铜纹样研究台 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"观察源自云南出土青铜器的六组织物纹样标本，对照平面、曲面与考古出处。"}]]}]}],null]}],null]}],"p":"$@24","v":null,"s":"$b"}},"a":"$@25","u":"$@26","b":"zIEPGSkxQwgiR7OsEX0Vw"}
+1e:null
 b:300
-25:true
+26:true
 b:C
-24:0
+25:0
 10:"$undefined"
 d:"$undefined"
 a:"$undefined"
-23:"$undefined"
-1e:"$undefined"
+24:"$undefined"
+1f:"$undefined"

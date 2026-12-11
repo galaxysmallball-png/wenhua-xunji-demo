@@ -1,0 +1,7 @@
+:HL["/wenhua-xunji-demo/_next/static/css/ff3a8209cf63b46c.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/38efea641573ffc4.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/8d9f89229db1ca02.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"research","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"resources","h":96,"c":"$Q2"}]]
+0:{"b":"zIEPGSkxQwgiR7OsEX0Vw","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

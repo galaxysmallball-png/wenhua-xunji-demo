@@ -1,56 +1,61 @@
 1:"$Sreact.fragment"
 2:"static/chunks/1847-675ce9aabb6f4b26.js"
 3:"static/chunks/14-25829a63ad58e2ff.js"
-4:"static/chunks/app/layout-2b7dd4ae09fef251.js"
+4:"static/chunks/app/layout-e50c43572ecc1881.js"
 5:I[6330,["1847","$2","14","$3","7177","$4"],"Navigation"]
 6:"WorkspaceBackdrop"
 7:I[9522,["1847","$2","14","$3","7177","$4"],"$6"]
 8:I[1698,[],""]
 9:I[8240,[],""]
 14:"static/chunks/456ca7e3-5f67106497c8070d.js"
-15:"static/chunks/1104-ccbe79c5a1293c40.js"
-16:"static/chunks/8758-208352618e17c120.js"
-17:"static/chunks/7238-f205534a489dfeec.js"
-18:"static/chunks/app/library/yunnan/%5Bid%5D/page-5b5baaa31728ee54.js"
-19:I[1847,["8847","$14","1847","$2","1104","$15","8758","$16","7238","$17","8308","$18"],""]
-1a:"YunnanAssetViewer"
-1b:I[3700,["8847","$14","1847","$2","1104","$15","8758","$16","7238","$17","8308","$18"],"$1a"]
-27:"ViewportBoundary"
-28:I[9755,[],"$27"]
-29:"MetadataBoundary"
-2a:I[9755,[],"$29"]
-2b:"$Sreact.suspense"
-:HL["/wenhua-xunji-demo/_next/static/css/917aca1d7e7a33e3.css","style"]
+15:"static/chunks/2422644c-99bbfc2dbc7c18d3.js"
+16:"static/chunks/aca6f398-112b00f9e9ccfbe8.js"
+17:"static/chunks/1104-ccbe79c5a1293c40.js"
+18:"static/chunks/1896-db62700b1f3db6a2.js"
+19:"static/chunks/7005-c1e8677116f66577.js"
+1a:"static/chunks/6780-27368778756156dc.js"
+1b:"static/chunks/2350-86bb898bd5220a7c.js"
+1c:"static/chunks/4086-159e57808314d769.js"
+1d:"static/chunks/app/library/yunnan/%5Bid%5D/page-a679468c9a111460.js"
+1e:I[1847,["8847","$14","6540","$15","3432","$16","1847","$2","1104","$17","1896","$18","7005","$19","6780","$1a","2350","$1b","4086","$1c","8308","$1d"],""]
+1f:"YunnanAssetViewer"
+20:I[3700,["8847","$14","6540","$15","3432","$16","1847","$2","1104","$17","1896","$18","7005","$19","6780","$1a","2350","$1b","4086","$1c","8308","$1d"],"$1f"]
+2c:"ViewportBoundary"
+2d:I[9755,[],"$2c"]
+2e:"MetadataBoundary"
+2f:I[9755,[],"$2e"]
+30:"$Sreact.suspense"
+:HL["/wenhua-xunji-demo/_next/static/css/ff3a8209cf63b46c.css","style"]
 b:X
 e:X
 e:C
-13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"needle-case-exhibit yunnan-asset","children":[["$","header",null,{"className":"needle-case-heading","children":[["$","$L19",null,{"prefetch":false,"className":"needle-case-back","href":"/library","children":[["$","span",null,{"aria-hidden":"true","children":"←"}],"资产库"]}],["$","div",null,{"className":"needle-case-title-row","children":[["$","div",null,{"children":[["$","p",null,{"className":"needle-case-period","children":["动植物文化象征"," ",["$","span",null,{"aria-hidden":"true"}]," ","云南丽江 · 纳西族地区"]}],["$","h1",null,{"children":"纳西族神路图"}]]}],["$","p",null,{"className":"needle-case-provenance","children":"长卷示意结构"}]]}]]}],["$","div",null,{"className":"yunnan-asset-layout","children":[["$","div",null,{"className":"yunnan-asset-main","children":["$","$L1b",null,{"asset":{"rights":"项目自制数字模型。引证链接指向发布机构，原图及原文依来源权利说明使用。","id":"spirit-scroll","title":"纳西族神路图","category":"动植物文化象征","region":"云南丽江 · 纳西族地区","culture":"纳西族东巴文化","period":"国家民委介绍的一件藏品为清代","modelType":"长卷示意结构","background":"神路图属于东巴宗教法物，涉及超度亡灵、生死轮回和纳西族的生命观。","morphology":"公开资料介绍棉质长卷，画面叙事复杂，涉及不同区域、人物与动物。","use":"宗教仪式语境见来源。页面只供观察卷轴、布面与分段结构。","method":"可变长度的双面布卷曲面连接两端卷轴。横置浏览时可以展开、收卷、定位左中右段。","assumptions":"两端卷轴、布面弯曲与等比例分区为构造示意。","unknown":"所引原图没有核定可用于本项目的许可，画面留空。分段不对应具体神祇或仪式内容。","sources":[{"title":"民族瑰宝 · 纳西族神路图","institution":"国家民族事务委员会","url":"https://www.neac.gov.cn/seac/c103108/202103/1144694.shtml","period":"清代"},{"title":"纳西族东巴画 · 国家级非遗名录","institution":"中国非物质文化遗产网 · 中国非物质文化遗产数字博物馆","url":"https://www.ihchina.cn/project_details/13912"}],"reviewStatus":"pending","grade":null}}]}],["$","aside",null,{"className":"yunnan-archive","aria-labelledby":"yunnan-dossier","children":[["$","h2",null,{"id":"yunnan-dossier","tabIndex":-1,"children":"文化档案"}],["$","dl",null,{"children":[["$","div",null,{"children":[["$","dt",null,{"children":"地区与文化"}],["$","dd",null,{"children":["云南丽江 · 纳西族地区"," · ","纳西族东巴文化"]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"历史时期"}],["$","dd",null,{"children":"国家民委介绍的一件藏品为清代"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"文化背景"}],["$","dd",null,{"children":"神路图属于东巴宗教法物，涉及超度亡灵、生死轮回和纳西族的生命观。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"形态特征"}],["$","dd",null,{"children":"公开资料介绍棉质长卷，画面叙事复杂，涉及不同区域、人物与动物。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"制作或使用"}],["$","dd",null,{"children":"宗教仪式语境见来源。页面只供观察卷轴、布面与分段结构。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"数字化方法"}],["$","dd",null,{"children":"可变长度的双面布卷曲面连接两端卷轴。横置浏览时可以展开、收卷、定位左中右段。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"建模假设"}],"$L1c"]}],"$L1d","$L1e","$L1f"]}],"$L20","$L21"]}]]}],"$undefined"]}],["$L22","$L23","$L24"],"$L25"]}],"p":"$@26","v":null,"s":"$b"}}]]
+13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"needle-case-exhibit yunnan-asset","children":[["$","header",null,{"className":"needle-case-heading","children":[["$","$L1e",null,{"prefetch":false,"className":"needle-case-back","href":"/library","children":[["$","span",null,{"aria-hidden":"true","children":"←"}],"资产库"]}],["$","div",null,{"className":"needle-case-title-row","children":[["$","div",null,{"children":[["$","p",null,{"className":"needle-case-period","children":["动植物文化象征"," ",["$","span",null,{"aria-hidden":"true"}]," ","云南丽江 · 纳西族地区"]}],["$","h1",null,{"children":"纳西族神路图"}]]}],["$","p",null,{"className":"needle-case-provenance","children":"长卷示意结构"}]]}]]}],["$","div",null,{"className":"yunnan-asset-layout","children":[["$","div",null,{"className":"yunnan-asset-main","children":["$","$L20",null,{"asset":{"rights":"项目自制数字模型。引证链接指向发布机构，原图及原文依来源权利说明使用。","id":"spirit-scroll","title":"纳西族神路图","category":"动植物文化象征","region":"云南丽江 · 纳西族地区","culture":"纳西族东巴文化","period":"国家民委介绍的一件藏品为清代","modelType":"长卷示意结构","background":"神路图属于东巴宗教法物，涉及超度亡灵、生死轮回和纳西族的生命观。","morphology":"公开资料介绍棉质长卷，画面叙事复杂，涉及不同区域、人物与动物。","use":"宗教仪式语境见来源。页面只供观察卷轴、布面与分段结构。","method":"可变长度的双面布卷曲面连接两端卷轴。横置浏览时可以展开、收卷、定位左中右段。","assumptions":"两端卷轴、布面弯曲与等比例分区为构造示意。","unknown":"所引原图没有核定可用于本项目的许可，画面留空。分段不对应具体神祇或仪式内容。","sources":[{"title":"民族瑰宝 · 纳西族神路图","institution":"国家民族事务委员会","url":"https://www.neac.gov.cn/seac/c103108/202103/1144694.shtml","period":"清代"},{"title":"纳西族东巴画 · 国家级非遗名录","institution":"中国非物质文化遗产网 · 中国非物质文化遗产数字博物馆","url":"https://www.ihchina.cn/project_details/13912"}],"reviewStatus":"pending","grade":null}}]}],["$","aside",null,{"className":"yunnan-archive","aria-labelledby":"yunnan-dossier","children":[["$","h2",null,{"id":"yunnan-dossier","tabIndex":-1,"children":"文化档案"}],["$","dl",null,{"children":[["$","div",null,{"children":[["$","dt",null,{"children":"地区与文化"}],["$","dd",null,{"children":["云南丽江 · 纳西族地区"," · ","纳西族东巴文化"]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"历史时期"}],["$","dd",null,{"children":"国家民委介绍的一件藏品为清代"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"文化背景"}],["$","dd",null,{"children":"神路图属于东巴宗教法物，涉及超度亡灵、生死轮回和纳西族的生命观。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"形态特征"}],["$","dd",null,{"children":"公开资料介绍棉质长卷，画面叙事复杂，涉及不同区域、人物与动物。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"制作或使用"}],["$","dd",null,{"children":"宗教仪式语境见来源。页面只供观察卷轴、布面与分段结构。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"数字化方法"}],["$","dd",null,{"children":"可变长度的双面布卷曲面连接两端卷轴。横置浏览时可以展开、收卷、定位左中右段。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"建模假设"}],"$L21"]}],"$L22","$L23","$L24"]}],"$L25","$L26"]}]]}],"$undefined"]}],["$L27","$L28","$L29"],"$L2a"]}],"p":"$@2b","v":null,"s":"$b"}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"spirit-scroll","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@12","v":"$e","s":"$b"},"c":"$Q13"}]]
 f:[["children",{"s":"yunnan","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
 c:[["children",{"s":"library","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/917aca1d7e7a33e3.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳到正文"}],["$","$L5",null,{}],["$","main",null,{"id":"main","className":"shell page-content","children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L28",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"文化寻迹"}],["$","meta","1",{"name":"description","content":"检索古籍原文，发现文化元素，保存可追溯的数字资产。"}]]}]}],null]}],null]}],"p":"$@2c","v":null,"s":"$b"}},"a":"$@2d","u":"$@2e","b":"uNQV-YxYrTky-9nnWyj7t"}
-2f:I[9755,[],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/ff3a8209cf63b46c.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳到正文"}],["$","$L5",null,{}],["$","main",null,{"id":"main","className":"shell page-content","children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$30",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"文化寻迹"}],["$","meta","1",{"name":"description","content":"检索古籍原文，发现文化元素，保存可追溯的数字资产。"}]]}]}],null]}],null]}],"p":"$@31","v":null,"s":"$b"}},"a":"$@32","u":"$@33","b":"zIEPGSkxQwgiR7OsEX0Vw"}
+34:I[9755,[],"OutletBoundary"]
 :HL["/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/391a609c1cffb820.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/bec8bec21430aa64.css","style"]
-1c:["$","dd",null,{"children":"两端卷轴、布面弯曲与等比例分区为构造示意。"}]
-1d:["$","div",null,{"children":[["$","dt",null,{"children":"尚待确认"}],["$","dd",null,{"children":"所引原图没有核定可用于本项目的许可，画面留空。分段不对应具体神祇或仪式内容。"}]]}]
-1e:["$","div",null,{"children":[["$","dt",null,{"children":"审核与证据等级"}],["$","dd",null,{"children":["待审核"," · ","待定级"]}]]}]
-1f:["$","div",null,{"children":[["$","dt",null,{"children":"版权与使用许可"}],["$","dd",null,{"children":"项目自制数字模型。引证链接指向发布机构，原图及原文依来源权利说明使用。"}]]}]
-20:["$","h3",null,{"children":"来源资料"}]
-21:["$","ul",null,{"className":"pattern-source-links","children":[["$","li","https://www.neac.gov.cn/seac/c103108/202103/1144694.shtml",{"children":[["$","a",null,{"href":"https://www.neac.gov.cn/seac/c103108/202103/1144694.shtml","target":"_blank","rel":"noreferrer","children":["民族瑰宝 · 纳西族神路图",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M6 18 18 6M8 6h10v10"}]}]]}],["$","small",null,{"children":["国家民族事务委员会"," · 清代"]}]]}],["$","li","https://www.ihchina.cn/project_details/13912",{"children":[["$","a",null,{"href":"https://www.ihchina.cn/project_details/13912","target":"_blank","rel":"noreferrer","children":["纳西族东巴画 · 国家级非遗名录",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":"$21:props:children:0:props:children:0:props:children:1:props:children"}]]}],["$","small",null,{"children":["中国非物质文化遗产网 · 中国非物质文化遗产数字博物馆",""]}]]}]]}]
-22:["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","precedence":"next"}]
-23:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/391a609c1cffb820.css","precedence":"next"}]
-24:["$","link","2",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/bec8bec21430aa64.css","precedence":"next"}]
-25:["$","$L2f",null,{"children":["$","$2b",null,{"name":"Next.MetadataOutlet","children":"$@30"}]}]
+21:["$","dd",null,{"children":"两端卷轴、布面弯曲与等比例分区为构造示意。"}]
+22:["$","div",null,{"children":[["$","dt",null,{"children":"尚待确认"}],["$","dd",null,{"children":"所引原图没有核定可用于本项目的许可，画面留空。分段不对应具体神祇或仪式内容。"}]]}]
+23:["$","div",null,{"children":[["$","dt",null,{"children":"审核与证据等级"}],["$","dd",null,{"children":["待审核"," · ","待定级"]}]]}]
+24:["$","div",null,{"children":[["$","dt",null,{"children":"版权与使用许可"}],["$","dd",null,{"children":"项目自制数字模型。引证链接指向发布机构，原图及原文依来源权利说明使用。"}]]}]
+25:["$","h3",null,{"children":"来源资料"}]
+26:["$","ul",null,{"className":"pattern-source-links","children":[["$","li","https://www.neac.gov.cn/seac/c103108/202103/1144694.shtml",{"children":[["$","a",null,{"href":"https://www.neac.gov.cn/seac/c103108/202103/1144694.shtml","target":"_blank","rel":"noreferrer","children":["民族瑰宝 · 纳西族神路图",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M6 18 18 6M8 6h10v10"}]}]]}],["$","small",null,{"children":["国家民族事务委员会"," · 清代"]}]]}],["$","li","https://www.ihchina.cn/project_details/13912",{"children":[["$","a",null,{"href":"https://www.ihchina.cn/project_details/13912","target":"_blank","rel":"noreferrer","children":["纳西族东巴画 · 国家级非遗名录",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":"$26:props:children:0:props:children:0:props:children:1:props:children"}]]}],["$","small",null,{"children":["中国非物质文化遗产网 · 中国非物质文化遗产数字博物馆",""]}]]}]]}]
+27:["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","precedence":"next"}]
+28:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/391a609c1cffb820.css","precedence":"next"}]
+29:["$","link","2",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/bec8bec21430aa64.css","precedence":"next"}]
+2a:["$","$L34",null,{"children":["$","$30",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
 b:300
-30:null
-2e:true
+35:null
+33:true
 b:C
-2d:0
+32:0
 12:"$undefined"
 10:"$undefined"
 d:"$undefined"
 a:"$undefined"
-2c:"$undefined"
-26:"$undefined"
+31:"$undefined"
+2b:"$undefined"
