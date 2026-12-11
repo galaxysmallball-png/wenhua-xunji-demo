@@ -1,19 +1,19 @@
 1:"$Sreact.fragment"
-2:"static/chunks/5587-bf231f55b3fd3ee7.js"
-3:"static/chunks/4643-f55d5ba8f2749209.js"
-4:"static/chunks/app/layout-0239be33dc70f30b.js"
-5:I[6358,["5587","$2","4643","$3","7177","$4"],"Navigation"]
+2:"static/chunks/5587-a8dc538170243aab.js"
+3:"static/chunks/4643-50aefc0cc16c64f2.js"
+4:"static/chunks/app/layout-6101fc67b4c5e782.js"
+5:I[56358,["5587","$2","4643","$3","7177","$4"],"Navigation"]
 6:"WorkspaceBackdrop"
-7:I[6430,["5587","$2","4643","$3","7177","$4"],"$6"]
-8:I[9630,[],""]
+7:I[66430,["5587","$2","4643","$3","7177","$4"],"$6"]
+8:I[99630,[],""]
 9:I[1380,[],""]
-10:I[887,[],"OutletBoundary"]
+10:I[30887,[],"OutletBoundary"]
 11:"$Sreact.suspense"
 13:"ViewportBoundary"
-14:I[887,[],"$13"]
+14:I[30887,[],"$13"]
 16:"MetadataBoundary"
-17:I[887,[],"$16"]
-19:I[5718,[],"default",1]
+17:I[30887,[],"$16"]
+19:I[15718,[],"default",1]
 :HL["/wenhua-xunji-demo/_next/static/css/c4e22f2a3d346b26.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/29fdad1175842414.css","style"]
@@ -22,23 +22,24 @@ e:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lf"
 d:[["children",{"s":{"n":"id","t":"d","k":"spirit-scroll","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qe"}]]
 c:[["children",{"s":"yunnan","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qd"}]]
 a:[["children",{"s":"library","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
-0:{"P":null,"c":["","library","yunnan","spirit-scroll",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/c4e22f2a3d346b26.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳到正文"}],["$","$L5",null,{}],["$","main",null,{"id":"main","className":"shell page-content","children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":"$L15"}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":"$L18"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$19",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"BPfq0LL3mIWsPwAKG5UPO"}
-1a:"static/chunks/63d2ba32-1cc6baf0adbdc916.js"
-1b:"static/chunks/34054d20-f345585a15ae5643.js"
-1c:"static/chunks/9d78c252-88b4988b5df5e403.js"
-1d:"static/chunks/5604-8e9946371cffe6d4.js"
-1e:"static/chunks/6356-dd297982a9593a12.js"
-1f:"static/chunks/3751-be132fa511c623d0.js"
-20:"static/chunks/2032-14489db6d7abf0be.js"
-21:"static/chunks/2733-93553624b4b33349.js"
-22:"static/chunks/7279-8442583951f44a21.js"
-23:"static/chunks/7389-25e47ab1693b65e3.js"
-24:"static/chunks/app/library/yunnan/%5Bid%5D/page-e5787563f6beb31a.js"
-25:I[5587,["7388","$1a","8441","$1b","6295","$1c","5587","$2","5604","$1d","6356","$1e","3751","$1f","2032","$20","2733","$21","7279","$22","7389","$23","8308","$24"],""]
+0:{"P":null,"c":["","library","yunnan","spirit-scroll",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/c4e22f2a3d346b26.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳到正文"}],["$","$L5",null,{}],["$","main",null,{"id":"main","className":"shell page-content","children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":"$L15"}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":"$L18"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$19",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"q5EkzyPnUpaa1YliWlcTS"}
+1a:"static/chunks/63d2ba32-83592b5544f09849.js"
+1b:"static/chunks/34054d20-9242160906f52c7d.js"
+1c:"static/chunks/9d78c252-3f525a62246f0fb3.js"
+1d:"static/chunks/5604-2af08e740ad621db.js"
+1e:"static/chunks/6356-e284f3a8b871b3d6.js"
+1f:"static/chunks/3751-2edd7ce326aa5eed.js"
+20:"static/chunks/3978-83f8e069b79f6a83.js"
+21:"static/chunks/2032-08b4d36822e66b1d.js"
+22:"static/chunks/8082-78a9f80f2579d0f7.js"
+23:"static/chunks/7389-f3b61eb32f957387.js"
+24:"static/chunks/app/library/yunnan/%5Bid%5D/page-45fc848a1e725a5b.js"
+25:I[65587,["7388","$1a","8441","$1b","6295","$1c","5587","$2","5604","$1d","6356","$1e","3751","$1f","3978","$20","2032","$21","8082","$22","7389","$23","8308","$24"],""]
 26:"YunnanAssetViewer"
-27:I[629,["7388","$1a","8441","$1b","6295","$1c","5587","$2","5604","$1d","6356","$1e","3751","$1f","2032","$20","2733","$21","7279","$22","7389","$23","8308","$24"],"$26"]
+27:I[60629,["7388","$1a","8441","$1b","6295","$1c","5587","$2","5604","$1d","6356","$1e","3751","$1f","3978","$20","2032","$21","8082","$22","7389","$23","8308","$24"],"$26"]
 b:C
 f:["$","article",null,{"className":"needle-case-exhibit yunnan-asset","children":[["$","header",null,{"className":"needle-case-heading","children":[["$","$L25",null,{"className":"needle-case-back","href":"/library","children":[["$","span",null,{"aria-hidden":"true","children":"←"}],"资产库"]}],["$","div",null,{"className":"needle-case-title-row","children":[["$","div",null,{"children":[["$","p",null,{"className":"needle-case-period","children":["动植物文化象征"," ",["$","span",null,{"aria-hidden":"true"}]," ","云南丽江 · 纳西族地区"]}],["$","h1",null,{"children":"纳西族神路图"}]]}],["$","p",null,{"className":"needle-case-provenance","children":"长卷示意结构"}]]}]]}],["$","div",null,{"className":"yunnan-asset-layout","children":[["$","div",null,{"className":"yunnan-asset-main","children":["$","$L27",null,{"asset":{"rights":"项目自制数字模型。引证链接指向发布机构，原图及原文依来源权利说明使用。","id":"spirit-scroll","title":"纳西族神路图","category":"动植物文化象征","region":"云南丽江 · 纳西族地区","culture":"纳西族东巴文化","period":"国家民委介绍的一件藏品为清代","modelType":"长卷示意结构","background":"神路图属于东巴宗教法物，涉及超度亡灵、生死轮回和纳西族的生命观。","morphology":"公开资料介绍棉质长卷，画面叙事复杂，涉及不同区域、人物与动物。","use":"宗教仪式语境见来源。页面只供观察卷轴、布面与分段结构。","method":"可变长度的双面布卷曲面连接两端卷轴。横置浏览时可以展开、收卷、定位左中右段。","assumptions":"两端卷轴、布面弯曲与等比例分区为构造示意。","unknown":"所引原图没有核定可用于本项目的许可，画面留空。分段不对应具体神祇或仪式内容。","sources":[{"title":"民族瑰宝 · 纳西族神路图","institution":"国家民族事务委员会","url":"https://www.neac.gov.cn/seac/c103108/202103/1144694.shtml","period":"清代"},{"title":"纳西族东巴画 · 国家级非遗名录","institution":"中国非物质文化遗产网 · 中国非物质文化遗产数字博物馆","url":"https://www.ihchina.cn/project_details/13912"}],"reviewStatus":"pending","grade":null}}]}],["$","aside",null,{"className":"yunnan-archive","aria-labelledby":"yunnan-dossier","children":[["$","h2",null,{"id":"yunnan-dossier","tabIndex":-1,"children":"文化档案"}],["$","dl",null,{"children":[["$","div",null,{"children":[["$","dt",null,{"children":"地区与文化"}],["$","dd",null,{"children":["云南丽江 · 纳西族地区"," · ","纳西族东巴文化"]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"历史时期"}],["$","dd",null,{"children":"国家民委介绍的一件藏品为清代"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"文化背景"}],["$","dd",null,{"children":"神路图属于东巴宗教法物，涉及超度亡灵、生死轮回和纳西族的生命观。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"形态特征"}],["$","dd",null,{"children":"公开资料介绍棉质长卷，画面叙事复杂，涉及不同区域、人物与动物。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"制作或使用"}],["$","dd",null,{"children":"宗教仪式语境见来源。页面只供观察卷轴、布面与分段结构。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"数字化方法"}],["$","dd",null,{"children":"可变长度的双面布卷曲面连接两端卷轴。横置浏览时可以展开、收卷、定位左中右段。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"建模假设"}],["$","dd",null,{"children":"两端卷轴、布面弯曲与等比例分区为构造示意。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"尚待确认"}],["$","dd",null,{"children":"所引原图没有核定可用于本项目的许可，画面留空。分段不对应具体神祇或仪式内容。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"审核与证据等级"}],["$","dd",null,{"children":["待审核"," · ","待定级"]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"版权与使用许可"}],["$","dd",null,{"children":"项目自制数字模型。引证链接指向发布机构，原图及原文依来源权利说明使用。"}]]}]]}],["$","h3",null,{"children":"来源资料"}],["$","ul",null,{"className":"pattern-source-links","children":[["$","li","https://www.neac.gov.cn/seac/c103108/202103/1144694.shtml",{"children":[["$","a",null,{"href":"https://www.neac.gov.cn/seac/c103108/202103/1144694.shtml","target":"_blank","rel":"noreferrer","children":["民族瑰宝 · 纳西族神路图",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M6 18 18 6M8 6h10v10"}]}]]}],["$","small",null,{"children":["国家民族事务委员会"," · 清代"]}]]}],["$","li","https://www.ihchina.cn/project_details/13912",{"children":[["$","a",null,{"href":"https://www.ihchina.cn/project_details/13912","target":"_blank","rel":"noreferrer","children":["纳西族东巴画 · 国家级非遗名录",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":"$f:props:children:1:props:children:1:props:children:3:props:children:0:props:children:0:props:children:1:props:children"}]]}],["$","small",null,{"children":["中国非物质文化遗产网 · 中国非物质文化遗产数字博物馆",""]}]]}]]}]]}]]}],"$undefined"]}]
 15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+28:I[60214,[],"IconMark"]
 12:null
-18:[["$","title","0",{"children":"纳西族神路图 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"公开资料介绍棉质长卷，画面叙事复杂，涉及不同区域、人物与动物。"}]]
+18:[["$","title","0",{"children":"纳西族神路图 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"公开资料介绍棉质长卷，画面叙事复杂，涉及不同区域、人物与动物。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L28","3",{}]]
