@@ -1,51 +1,50 @@
 1:"$Sreact.fragment"
-2:"static/chunks/1847-675ce9aabb6f4b26.js"
-3:"static/chunks/14-25829a63ad58e2ff.js"
-4:"static/chunks/app/layout-e50c43572ecc1881.js"
-5:I[6330,["1847","$2","14","$3","7177","$4"],"Navigation"]
+2:"static/chunks/5587-bf231f55b3fd3ee7.js"
+3:"static/chunks/4643-f55d5ba8f2749209.js"
+4:"static/chunks/app/layout-0239be33dc70f30b.js"
+5:I[6358,["5587","$2","4643","$3","7177","$4"],"Navigation"]
 6:"WorkspaceBackdrop"
-7:I[9522,["1847","$2","14","$3","7177","$4"],"$6"]
-8:I[1698,[],""]
-9:I[8240,[],""]
-14:"static/chunks/456ca7e3-5f67106497c8070d.js"
-15:"static/chunks/2422644c-99bbfc2dbc7c18d3.js"
-16:"static/chunks/aca6f398-112b00f9e9ccfbe8.js"
-17:"static/chunks/1104-ccbe79c5a1293c40.js"
-18:"static/chunks/1896-db62700b1f3db6a2.js"
-19:"static/chunks/7005-c1e8677116f66577.js"
-1a:"static/chunks/6780-27368778756156dc.js"
-1b:"static/chunks/2350-86bb898bd5220a7c.js"
-1c:"static/chunks/4086-159e57808314d769.js"
-1d:"static/chunks/app/library/yunnan/%5Bid%5D/page-a679468c9a111460.js"
-1e:I[1847,["8847","$14","6540","$15","3432","$16","1847","$2","1104","$17","1896","$18","7005","$19","6780","$1a","2350","$1b","4086","$1c","8308","$1d"],""]
-1f:"YunnanAssetViewer"
-20:I[3700,["8847","$14","6540","$15","3432","$16","1847","$2","1104","$17","1896","$18","7005","$19","6780","$1a","2350","$1b","4086","$1c","8308","$1d"],"$1f"]
+7:I[6430,["5587","$2","4643","$3","7177","$4"],"$6"]
+8:I[9630,[],""]
+9:I[1380,[],""]
+14:"static/chunks/63d2ba32-1cc6baf0adbdc916.js"
+15:"static/chunks/34054d20-f345585a15ae5643.js"
+16:"static/chunks/9d78c252-88b4988b5df5e403.js"
+17:"static/chunks/5604-8e9946371cffe6d4.js"
+18:"static/chunks/6356-dd297982a9593a12.js"
+19:"static/chunks/3751-be132fa511c623d0.js"
+1a:"static/chunks/2032-14489db6d7abf0be.js"
+1b:"static/chunks/2733-93553624b4b33349.js"
+1c:"static/chunks/7279-8442583951f44a21.js"
+1d:"static/chunks/7389-25e47ab1693b65e3.js"
+1e:"static/chunks/app/library/yunnan/%5Bid%5D/page-e5787563f6beb31a.js"
+1f:I[5587,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","2032","$1a","2733","$1b","7279","$1c","7389","$1d","8308","$1e"],""]
+20:"YunnanAssetViewer"
+21:I[629,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","2032","$1a","2733","$1b","7279","$1c","7389","$1d","8308","$1e"],"$20"]
 2b:"ViewportBoundary"
-2c:I[9755,[],"$2b"]
+2c:I[887,[],"$2b"]
 2d:"MetadataBoundary"
-2e:I[9755,[],"$2d"]
+2e:I[887,[],"$2d"]
 2f:"$Sreact.suspense"
-:HL["/wenhua-xunji-demo/_next/static/css/ff3a8209cf63b46c.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/c4e22f2a3d346b26.css","style"]
 b:X
 e:X
 e:C
-13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"needle-case-exhibit yunnan-asset","children":[["$","header",null,{"className":"needle-case-heading","children":[["$","$L1e",null,{"prefetch":false,"className":"needle-case-back","href":"/library","children":[["$","span",null,{"aria-hidden":"true","children":"←"}],"资产库"]}],["$","div",null,{"className":"needle-case-title-row","children":[["$","div",null,{"children":[["$","p",null,{"className":"needle-case-period","children":["材料"," ",["$","span",null,{"aria-hidden":"true"}]," ","云南迪庆 · 香格里拉三坝纳西族乡白地村"]}],["$","h1",null,{"children":"阿当达与东巴纸"}]]}],["$","p",null,{"className":"needle-case-provenance","children":"材料与工序示意"}]]}]]}],["$","div",null,{"className":"yunnan-asset-layout","children":[["$","div",null,{"className":"yunnan-asset-main","children":["$","$L20",null,{"asset":{"rights":"项目自制数字模型。引证链接指向发布机构，原图及原文依来源权利说明使用。","id":"dongba-paper","title":"阿当达与东巴纸","category":"材料","region":"云南迪庆 · 香格里拉三坝纳西族乡白地村","culture":"纳西族东巴造纸技艺","period":null,"modelType":"材料与工序示意","aliases":["阿当达","东巴纸","东巴造纸技艺"],"background":"国家级非遗档案记载，东巴纸的重要原料阿当达经鉴定为瑞香科丽江荛花。","morphology":"所引资料描述纸质厚、色白。模型展示松散纤维、厚薄各异的纸样、纸边和纤维表面。","use":"用原料、纤维、纸浆、成纸四个节点观察从采集晒干、浸泡蒸煮、漂洗舂料至浇纸、贴纸和晒纸的过程。东巴纸可用于书写经文。","method":"使用曲线纤维、带厚度的纸样曲面、木臼内腔和纸帘木框构成分阶段标本。","assumptions":"原料束的外形、纸样厚度、装置比例与摆放为示意，无真实产品厚度测量值。","unknown":"未取得可核实植物外观的参考，仅展示造纸原料纤维，不描绘植株、叶、花或果实。","sources":[{"title":"纳西族东巴造纸技艺 · 国家级非遗名录","institution":"中国非物质文化遗产网 · 中国非物质文化遗产数字博物馆","url":"https://www.ihchina.cn/project_details/14384"}],"reviewStatus":"pending","grade":null}}]}],["$","aside",null,{"className":"yunnan-archive","aria-labelledby":"yunnan-dossier","children":[["$","h2",null,{"id":"yunnan-dossier","tabIndex":-1,"children":"文化档案"}],["$","dl",null,{"children":[["$","div",null,{"children":[["$","dt",null,{"children":"地区与文化"}],["$","dd",null,{"children":["云南迪庆 · 香格里拉三坝纳西族乡白地村"," · ","纳西族东巴造纸技艺"]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"历史时期"}],["$","dd",null,{"children":"待核或未定"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"文化背景"}],["$","dd",null,{"children":"国家级非遗档案记载，东巴纸的重要原料阿当达经鉴定为瑞香科丽江荛花。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"形态特征"}],["$","dd",null,{"children":"所引资料描述纸质厚、色白。模型展示松散纤维、厚薄各异的纸样、纸边和纤维表面。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"制作或使用"}],["$","dd",null,{"children":"用原料、纤维、纸浆、成纸四个节点观察从采集晒干、浸泡蒸煮、漂洗舂料至浇纸、贴纸和晒纸的过程。东巴纸可用于书写经文。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"数字化方法"}],["$","dd",null,{"children":"使用曲线纤维、带厚度的纸样曲面、木臼内腔和纸帘木框构成分阶段标本。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"建模假设"}],["$","dd",null,{"children":"原料束的外形、纸样厚度、装置比例与摆放为示意，无真实产品厚度测量值。"}]]}],"$L21","$L22","$L23"]}],"$L24","$L25"]}]]}],"$undefined"]}],["$L26","$L27","$L28"],"$L29"]}],"p":"$@2a","v":null,"s":"$b"}}]]
+13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"needle-case-exhibit yunnan-asset","children":[["$","header",null,{"className":"needle-case-heading","children":[["$","$L1f",null,{"className":"needle-case-back","href":"/library","children":[["$","span",null,{"aria-hidden":"true","children":"←"}],"资产库"]}],["$","div",null,{"className":"needle-case-title-row","children":[["$","div",null,{"children":[["$","p",null,{"className":"needle-case-period","children":["材料"," ",["$","span",null,{"aria-hidden":"true"}]," ","云南迪庆 · 香格里拉三坝纳西族乡白地村"]}],["$","h1",null,{"children":"阿当达与东巴纸"}]]}],["$","p",null,{"className":"needle-case-provenance","children":"材料与工序示意"}]]}]]}],["$","div",null,{"className":"yunnan-asset-layout","children":[["$","div",null,{"className":"yunnan-asset-main","children":["$","$L21",null,{"asset":{"rights":"项目自制数字模型。引证链接指向发布机构，原图及原文依来源权利说明使用。","id":"dongba-paper","title":"阿当达与东巴纸","category":"材料","region":"云南迪庆 · 香格里拉三坝纳西族乡白地村","culture":"纳西族东巴造纸技艺","period":null,"modelType":"材料与工序示意","aliases":["阿当达","东巴纸","东巴造纸技艺"],"background":"国家级非遗档案记载，东巴纸的重要原料阿当达经鉴定为瑞香科丽江荛花。","morphology":"所引资料描述纸质厚、色白。模型展示松散纤维、厚薄各异的纸样、纸边和纤维表面。","use":"用原料、纤维、纸浆、成纸四个节点观察从采集晒干、浸泡蒸煮、漂洗舂料至浇纸、贴纸和晒纸的过程。东巴纸可用于书写经文。","method":"使用曲线纤维、带厚度的纸样曲面、木臼内腔和纸帘木框构成分阶段标本。","assumptions":"原料束的外形、纸样厚度、装置比例与摆放为示意，无真实产品厚度测量值。","unknown":"未取得可核实植物外观的参考，仅展示造纸原料纤维，不描绘植株、叶、花或果实。","sources":[{"title":"纳西族东巴造纸技艺 · 国家级非遗名录","institution":"中国非物质文化遗产网 · 中国非物质文化遗产数字博物馆","url":"https://www.ihchina.cn/project_details/14384"}],"reviewStatus":"pending","grade":null}}]}],["$","aside",null,{"className":"yunnan-archive","aria-labelledby":"yunnan-dossier","children":[["$","h2",null,{"id":"yunnan-dossier","tabIndex":-1,"children":"文化档案"}],["$","dl",null,{"children":[["$","div",null,{"children":[["$","dt",null,{"children":"地区与文化"}],["$","dd",null,{"children":["云南迪庆 · 香格里拉三坝纳西族乡白地村"," · ","纳西族东巴造纸技艺"]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"历史时期"}],["$","dd",null,{"children":"待核或未定"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"文化背景"}],["$","dd",null,{"children":"国家级非遗档案记载，东巴纸的重要原料阿当达经鉴定为瑞香科丽江荛花。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"形态特征"}],["$","dd",null,{"children":"所引资料描述纸质厚、色白。模型展示松散纤维、厚薄各异的纸样、纸边和纤维表面。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"制作或使用"}],["$","dd",null,{"children":"用原料、纤维、纸浆、成纸四个节点观察从采集晒干、浸泡蒸煮、漂洗舂料至浇纸、贴纸和晒纸的过程。东巴纸可用于书写经文。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"数字化方法"}],["$","dd",null,{"children":"使用曲线纤维、带厚度的纸样曲面、木臼内腔和纸帘木框构成分阶段标本。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"建模假设"}],["$","dd",null,{"children":"原料束的外形、纸样厚度、装置比例与摆放为示意，无真实产品厚度测量值。"}]]}],"$L22","$L23","$L24"]}],"$L25","$L26"]}]]}],"$undefined"]}],["$L27","$L28"],"$L29"]}],"p":"$@2a","v":null,"s":"$b"}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"dongba-paper","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@12","v":"$e","s":"$b"},"c":"$Q13"}]]
 f:[["children",{"s":"yunnan","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
 c:[["children",{"s":"library","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/ff3a8209cf63b46c.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳到正文"}],["$","$L5",null,{}],["$","main",null,{"id":"main","className":"shell page-content","children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"文化寻迹"}],["$","meta","1",{"name":"description","content":"检索古籍原文，发现文化元素，保存可追溯的数字资产。"}]]}]}],null]}],null]}],"p":"$@30","v":null,"s":"$b"}},"a":"$@31","u":"$@32","b":"RgIk4bCSNfUdJBms-7vUN"}
-33:I[9755,[],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/c4e22f2a3d346b26.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳到正文"}],["$","$L5",null,{}],["$","main",null,{"id":"main","className":"shell page-content","children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"阿当达与东巴纸 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"所引资料描述纸质厚、色白。模型展示松散纤维、厚薄各异的纸样、纸边和纤维表面。"}]]}]}],null]}],null]}],"p":"$@30","v":null,"s":"$b"}},"a":"$@31","u":"$@32","b":"BPfq0LL3mIWsPwAKG5UPO"}
+33:I[887,[],"OutletBoundary"]
 :HL["/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","style"]
-:HL["/wenhua-xunji-demo/_next/static/css/391a609c1cffb820.css","style"]
-:HL["/wenhua-xunji-demo/_next/static/css/bec8bec21430aa64.css","style"]
-21:["$","div",null,{"children":[["$","dt",null,{"children":"尚待确认"}],["$","dd",null,{"children":"未取得可核实植物外观的参考，仅展示造纸原料纤维，不描绘植株、叶、花或果实。"}]]}]
-22:["$","div",null,{"children":[["$","dt",null,{"children":"审核与证据等级"}],["$","dd",null,{"children":["待审核"," · ","待定级"]}]]}]
-23:["$","div",null,{"children":[["$","dt",null,{"children":"版权与使用许可"}],["$","dd",null,{"children":"项目自制数字模型。引证链接指向发布机构，原图及原文依来源权利说明使用。"}]]}]
-24:["$","h3",null,{"children":"来源资料"}]
-25:["$","ul",null,{"className":"pattern-source-links","children":[["$","li","https://www.ihchina.cn/project_details/14384",{"children":[["$","a",null,{"href":"https://www.ihchina.cn/project_details/14384","target":"_blank","rel":"noreferrer","children":["纳西族东巴造纸技艺 · 国家级非遗名录",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M6 18 18 6M8 6h10v10"}]}]]}],["$","small",null,{"children":["中国非物质文化遗产网 · 中国非物质文化遗产数字博物馆",""]}]]}]]}]
-26:["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","precedence":"next"}]
-27:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/391a609c1cffb820.css","precedence":"next"}]
-28:["$","link","2",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/bec8bec21430aa64.css","precedence":"next"}]
+:HL["/wenhua-xunji-demo/_next/static/css/29fdad1175842414.css","style"]
+22:["$","div",null,{"children":[["$","dt",null,{"children":"尚待确认"}],["$","dd",null,{"children":"未取得可核实植物外观的参考，仅展示造纸原料纤维，不描绘植株、叶、花或果实。"}]]}]
+23:["$","div",null,{"children":[["$","dt",null,{"children":"审核与证据等级"}],["$","dd",null,{"children":["待审核"," · ","待定级"]}]]}]
+24:["$","div",null,{"children":[["$","dt",null,{"children":"版权与使用许可"}],["$","dd",null,{"children":"项目自制数字模型。引证链接指向发布机构，原图及原文依来源权利说明使用。"}]]}]
+25:["$","h3",null,{"children":"来源资料"}]
+26:["$","ul",null,{"className":"pattern-source-links","children":[["$","li","https://www.ihchina.cn/project_details/14384",{"children":[["$","a",null,{"href":"https://www.ihchina.cn/project_details/14384","target":"_blank","rel":"noreferrer","children":["纳西族东巴造纸技艺 · 国家级非遗名录",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M6 18 18 6M8 6h10v10"}]}]]}],["$","small",null,{"children":["中国非物质文化遗产网 · 中国非物质文化遗产数字博物馆",""]}]]}]]}]
+27:["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","precedence":"next"}]
+28:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/29fdad1175842414.css","precedence":"next"}]
 29:["$","$L33",null,{"children":["$","$2f",null,{"name":"Next.MetadataOutlet","children":"$@34"}]}]
 b:300
 34:null
