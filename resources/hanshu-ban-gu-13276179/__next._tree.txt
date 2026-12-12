@@ -1,6 +1,6 @@
-:HL["/wenhua-xunji-demo/_next/static/css/7175c5a4697ea9c0.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/fc9a55ab16176ae3.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/a87c7d24c3ec7709.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"id","t":"d","k":"hanshu-ban-gu-13276179","s":["import","research"]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"resources","h":96,"c":"$Q2"}]]
-0:{"b":"VUe05rGxSZzjCy64FikMv","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"bOm0HOfXxWDg5h_p95Khj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

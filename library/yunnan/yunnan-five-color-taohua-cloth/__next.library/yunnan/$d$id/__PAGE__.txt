@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
 2:"static/chunks/5587-a8dc538170243aab.js"
 3:"static/chunks/4643-50aefc0cc16c64f2.js"
-4:"static/chunks/app/layout-4d8ff56f99933520.js"
+4:"static/chunks/app/layout-604e7f2d998251d1.js"
 5:I[56358,["5587","$2","4643","$3","7177","$4"],"Navigation"]
 6:"WorkspaceBackdrop"
 7:I[66430,["5587","$2","4643","$3","7177","$4"],"$6"]
@@ -16,9 +16,9 @@
 1a:"static/chunks/5489-fcbe701fff0a3598.js"
 1b:"static/chunks/2032-08b4d36822e66b1d.js"
 1c:"static/chunks/4544-ded54070fb7cba43.js"
-1d:"static/chunks/7279-5dae673ad848e93f.js"
+1d:"static/chunks/7279-5dbae5d69d7b135f.js"
 1e:"static/chunks/784-b5f46c36eff13457.js"
-1f:"static/chunks/app/library/yunnan/%5Bid%5D/page-7ef723ad8dfda808.js"
+1f:"static/chunks/app/library/yunnan/%5Bid%5D/page-2933619cb0adcff1.js"
 20:I[65587,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","5489","$1a","2032","$1b","4544","$1c","7279","$1d","784","$1e","8308","$1f"],""]
 21:I[98223,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","5489","$1a","2032","$1b","4544","$1c","7279","$1d","784","$1e","8308","$1f"],"RareExhibit"]
 2a:"ViewportBoundary"
@@ -27,7 +27,7 @@
 2d:I[30887,[],"$2c"]
 2e:"$Sreact.suspense"
 2f:I[60214,[],"IconMark"]
-:HL["/wenhua-xunji-demo/_next/static/css/7175c5a4697ea9c0.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/fc9a55ab16176ae3.css","style"]
 b:X
 e:X
 e:C
@@ -35,7 +35,7 @@ e:C
 11:[["children",{"s":{"n":"id","t":"d","k":"yunnan-five-color-taohua-cloth","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@12","v":"$e","s":"$b"},"c":"$Q13"}]]
 f:[["children",{"s":"yunnan","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
 c:[["children",{"s":"library","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/7175c5a4697ea9c0.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳到正文"}],["$","$L5",null,{}],["$","main",null,{"id":"main","className":"shell page-content","children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"滇中五彩桃花布 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"原文将五彩桃花布与女装、桶裙和孟春跳月风俗一同记载。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L2f","3",{}]]}]}],null]}],null]}],"p":"$@30","v":null,"s":"$b"}},"a":"$@31","u":"$@32","b":"VUe05rGxSZzjCy64FikMv"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/fc9a55ab16176ae3.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳到正文"}],["$","$L5",null,{}],["$","main",null,{"id":"main","className":"shell page-content","children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"滇中五彩桃花布 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"原文将五彩桃花布与女装、桶裙和孟春跳月风俗一同记载。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L2f","3",{}]]}]}],null]}],null]}],"p":"$@30","v":null,"s":"$b"}},"a":"$@31","u":"$@32","b":"bOm0HOfXxWDg5h_p95Khj"}
 33:"CuratedSaveButton"
 34:I[18189,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","5489","$1a","2032","$1b","4544","$1c","7279","$1d","784","$1e","8308","$1f"],"$33"]
 35:"ProvenanceButton"
@@ -44,13 +44,13 @@ c:[["children",{"s":"library","h":96,"d":{"r":["$","$1","c",{"children":[null,["
 38:I[84570,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","5489","$1a","2032","$1b","4544","$1c","7279","$1d","784","$1e","8308","$1f"],"$37"]
 39:I[30887,[],"OutletBoundary"]
 :HL["/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","style"]
-:HL["/wenhua-xunji-demo/_next/static/css/c9cb01fdf19e972a.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/35cf1ec6e4997e87.css","style"]
 22:["$","path",null,{"d":"M6 18 18 6M8 6h10v10"}]
 23:["$","div",null,{"className":"rare-archive-actions","children":[["$","$L34",null,{"id":"yunnan-five-color-taohua-cloth"}],["$","$L36",null,{"asset":{"id":"yunnan-five-color-taohua-cloth","title":"滇中五彩桃花布","category":"传统纹样","period":"明清风俗，清代文献","region":"云南滇中","culture":"滇中服饰与跳月","morphology":"原文将五彩桃花布与女装、桶裙和孟春跳月风俗一同记载。","assumptions":"以绯桃、靛蓝、缃黄、淡青与松烟墨配成桃花穗和细密菱格纹带。","method":"高清平面布料与同一纹样的微弯织物网格，分阶段观察底布、排纹与染色提花。","use":"围巾、抱枕、联名服装或布艺包袋。","unknown":"配色、尺寸比例、局部纹饰及参考图中的细节仍需实物或其他文献佐证。","rights":"用户提供的预置复原图。古籍与电子转录的使用说明见来源文献。","applications":"围巾、抱枕、联名服装或布艺包袋。","cover":"/exhibits/curated-yunnan/yunnan-five-color-taohua-cloth-thumb.webp","image":"/exhibits/curated-yunnan/yunnan-five-color-taohua-cloth-flat.webp","citations":[{"kind":"古籍原文","title":"《增訂南詔野史》卷下 · 滇中族俗","edition":"胡蔚本（维基文库）","documentId":"yunnan-nanzhao-yeshi-customs","locator":"滇中花苗 · 桃花布與跳月","quote":"女布冠套頭衣，桶裙，皆用五綵桃花布為之。每歲孟春跳月，男吹蘆笙，女振鈴唱和，並肩舞蹈，終日不倦。","readerPath":"/resources/yunnan-nanzhao-yeshi-customs#ordinal-1","sourceUrl":"https://zh.wikisource.org/wiki/南詔野史_(胡蔚本)"}],"sources":[{"title":"《增訂南詔野史》卷下 · 滇中族俗","institution":"胡蔚本（维基文库）","url":"https://zh.wikisource.org/wiki/南詔野史_(胡蔚本)"}]},"compact":true}]]}]
 24:["$","p",null,{"className":"rare-exhibit-actions","children":["$","$L20",null,{"href":"/workshop/pattern-lab?pattern=yunnan-five-color-taohua-cloth#pattern-dossier","children":["在纹样研究台观察 ",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"m9 6 6 6-6 6"}]}]]}]}]
 25:["$","$L38",null,{"id":"yunnan-five-color-taohua-cloth","title":"滇中五彩桃花布"}]
 26:["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","precedence":"next"}]
-27:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/c9cb01fdf19e972a.css","precedence":"next"}]
+27:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/35cf1ec6e4997e87.css","precedence":"next"}]
 28:["$","$L39",null,{"children":["$","$2e",null,{"name":"Next.MetadataOutlet","children":"$@3a"}]}]
 b:300
 3a:null

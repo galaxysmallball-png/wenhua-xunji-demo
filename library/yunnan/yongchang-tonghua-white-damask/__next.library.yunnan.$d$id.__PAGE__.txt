@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
 2:"static/chunks/5587-a8dc538170243aab.js"
 3:"static/chunks/4643-50aefc0cc16c64f2.js"
-4:"static/chunks/app/layout-4d8ff56f99933520.js"
+4:"static/chunks/app/layout-604e7f2d998251d1.js"
 5:I[56358,["5587","$2","4643","$3","7177","$4"],"Navigation"]
 6:"WorkspaceBackdrop"
 7:I[66430,["5587","$2","4643","$3","7177","$4"],"$6"]
@@ -16,9 +16,9 @@
 1a:"static/chunks/5489-fcbe701fff0a3598.js"
 1b:"static/chunks/2032-08b4d36822e66b1d.js"
 1c:"static/chunks/4544-ded54070fb7cba43.js"
-1d:"static/chunks/7279-5dae673ad848e93f.js"
+1d:"static/chunks/7279-5dbae5d69d7b135f.js"
 1e:"static/chunks/784-b5f46c36eff13457.js"
-1f:"static/chunks/app/library/yunnan/%5Bid%5D/page-7ef723ad8dfda808.js"
+1f:"static/chunks/app/library/yunnan/%5Bid%5D/page-2933619cb0adcff1.js"
 20:I[65587,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","5489","$1a","2032","$1b","4544","$1c","7279","$1d","784","$1e","8308","$1f"],""]
 21:I[98223,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","5489","$1a","2032","$1b","4544","$1c","7279","$1d","784","$1e","8308","$1f"],"RareExhibit"]
 2b:"ViewportBoundary"
@@ -27,7 +27,7 @@
 2e:I[30887,[],"$2d"]
 2f:"$Sreact.suspense"
 30:I[60214,[],"IconMark"]
-:HL["/wenhua-xunji-demo/_next/static/css/7175c5a4697ea9c0.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/fc9a55ab16176ae3.css","style"]
 b:X
 e:X
 e:C
@@ -35,7 +35,7 @@ e:C
 11:[["children",{"s":{"n":"id","t":"d","k":"yongchang-tonghua-white-damask","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@12","v":"$e","s":"$b"},"c":"$Q13"}]]
 f:[["children",{"s":"yunnan","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
 c:[["children",{"s":"library","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/7175c5a4697ea9c0.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳到正文"}],["$","$L5",null,{}],["$","main",null,{"id":"main","className":"shell page-content","children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"永昌梧桐木花洁白桐花布 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"两书记取梧桐木花絮绩布，布洁白且宽约五尺。《华阳国志》记俗称桐华布。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L30","3",{}]]}]}],null]}],null]}],"p":"$@31","v":null,"s":"$b"}},"a":"$@32","u":"$@33","b":"VUe05rGxSZzjCy64FikMv"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/fc9a55ab16176ae3.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳到正文"}],["$","$L5",null,{}],["$","main",null,{"id":"main","className":"shell page-content","children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"永昌梧桐木花洁白桐花布 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"两书记取梧桐木花絮绩布，布洁白且宽约五尺。《华阳国志》记俗称桐华布。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L30","3",{}]]}]}],null]}],null]}],"p":"$@31","v":null,"s":"$b"}},"a":"$@32","u":"$@33","b":"bOm0HOfXxWDg5h_p95Khj"}
 34:"CuratedSaveButton"
 35:I[18189,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","5489","$1a","2032","$1b","4544","$1c","7279","$1d","784","$1e","8308","$1f"],"$34"]
 36:"ProvenanceButton"
@@ -44,14 +44,14 @@ c:[["children",{"s":"library","h":96,"d":{"r":["$","$1","c",{"children":[null,["
 39:I[84570,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","5489","$1a","2032","$1b","4544","$1c","7279","$1d","784","$1e","8308","$1f"],"$38"]
 3a:I[30887,[],"OutletBoundary"]
 :HL["/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","style"]
-:HL["/wenhua-xunji-demo/_next/static/css/c9cb01fdf19e972a.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/35cf1ec6e4997e87.css","style"]
 22:["$","path",null,{"d":"M6 18 18 6M8 6h10v10"}]
 23:["$","div","yunnan-houhanshu-ailao2",{"children":[["$","strong",null,{"children":"哀牢夷 · 梧桐木華"}],["$","blockquote",null,{"lang":"zh-Hant","children":"有梧桐木華，績以為布，幅廣五尺，潔白不受垢污。先以覆亡人，然後服之。"}],["$","div",null,{"className":"demo-source-links","children":[["$","$L20",null,{"href":"/resources/yunnan-houhanshu-ailao#ordinal-2","children":"查看收录文献"}],["$","a",null,{"href":"https://zh.wikisource.org/wiki/後漢書/卷86#哀牢夷","target":"_blank","rel":"noreferrer","children":["《後漢書》卷八十六 · 南蠻西南夷列傳 · 哀牢夷"," ",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":"$22"}]]}]]}]]}]
 24:["$","div",null,{"className":"rare-archive-actions","children":[["$","$L35",null,{"id":"yongchang-tonghua-white-damask"}],["$","$L37",null,{"asset":{"id":"yongchang-tonghua-white-damask","title":"永昌梧桐木花洁白桐花布","category":"传统纹样","period":"东汉至东晋文献","region":"云南永昌（今保山）","culture":"永昌植物纤维织造","morphology":"两书记取梧桐木花絮绩布，布洁白且宽约五尺。《华阳国志》记俗称桐华布。","assumptions":"以白色同色异织模拟纤维反光，排布桐花团纹及云水回纹。","method":"高清平面布料与同一纹样的微弯织物网格，分阶段观察底布、排纹与染色提花。","use":"床品、白色礼服暗纹、茶席或透光屏风。","unknown":"古籍中的梧桐木所指植物与尺制仍需考证。","rights":"用户提供的预置复原图。古籍与电子转录的使用说明见来源文献。","applications":"床品、白色礼服暗纹、茶席或透光屏风。","cover":"/exhibits/curated-yunnan/yongchang-tonghua-white-damask-thumb.webp","image":"/exhibits/curated-yunnan/yongchang-tonghua-white-damask-flat.webp","citations":[{"kind":"古籍原文","title":"《華陽國志》卷四 · 南中志 · 永昌郡","edition":"《華陽國志校補圖注》电子转录","documentId":"yunnan-huayang-yongchang","locator":"永昌郡 · 桐華布","quote":"有梧桐木，其華柔如絲，民績以為布，幅廣五尺以還，潔白不受污，俗名曰桐華布。","readerPath":"/resources/yunnan-huayang-yongchang#ordinal-2","sourceUrl":"https://zh.wikisource.org/wiki/華陽國志/卷四#永昌郡"},{"kind":"古籍原文","title":"《後漢書》卷八十六 · 南蠻西南夷列傳 · 哀牢夷","edition":"维基文库电子转录","documentId":"yunnan-houhanshu-ailao","locator":"哀牢夷 · 梧桐木華","quote":"有梧桐木華，績以為布，幅廣五尺，潔白不受垢污。先以覆亡人，然後服之。","readerPath":"/resources/yunnan-houhanshu-ailao#ordinal-2","sourceUrl":"https://zh.wikisource.org/wiki/後漢書/卷86#哀牢夷"}],"sources":[{"title":"《華陽國志》卷四 · 南中志 · 永昌郡","institution":"《華陽國志校補圖注》电子转录","url":"https://zh.wikisource.org/wiki/華陽國志/卷四#永昌郡"},{"title":"《後漢書》卷八十六 · 南蠻西南夷列傳 · 哀牢夷","institution":"维基文库电子转录","url":"https://zh.wikisource.org/wiki/後漢書/卷86#哀牢夷"}]},"compact":true}]]}]
 25:["$","p",null,{"className":"rare-exhibit-actions","children":["$","$L20",null,{"href":"/workshop/pattern-lab?pattern=yongchang-tonghua-white-damask#pattern-dossier","children":["在纹样研究台观察 ",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"m9 6 6 6-6 6"}]}]]}]}]
 26:["$","$L39",null,{"id":"yongchang-tonghua-white-damask","title":"永昌梧桐木花洁白桐花布"}]
 27:["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","precedence":"next"}]
-28:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/c9cb01fdf19e972a.css","precedence":"next"}]
+28:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/35cf1ec6e4997e87.css","precedence":"next"}]
 29:["$","$L3a",null,{"children":["$","$2f",null,{"name":"Next.MetadataOutlet","children":"$@3b"}]}]
 b:300
 3b:null

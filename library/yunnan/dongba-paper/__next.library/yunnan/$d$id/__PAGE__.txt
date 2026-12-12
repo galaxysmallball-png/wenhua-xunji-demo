@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
 2:"static/chunks/5587-a8dc538170243aab.js"
 3:"static/chunks/4643-50aefc0cc16c64f2.js"
-4:"static/chunks/app/layout-4d8ff56f99933520.js"
+4:"static/chunks/app/layout-604e7f2d998251d1.js"
 5:I[56358,["5587","$2","4643","$3","7177","$4"],"Navigation"]
 6:"WorkspaceBackdrop"
 7:I[66430,["5587","$2","4643","$3","7177","$4"],"$6"]
@@ -16,9 +16,9 @@
 1a:"static/chunks/5489-fcbe701fff0a3598.js"
 1b:"static/chunks/2032-08b4d36822e66b1d.js"
 1c:"static/chunks/4544-ded54070fb7cba43.js"
-1d:"static/chunks/7279-5dae673ad848e93f.js"
+1d:"static/chunks/7279-5dbae5d69d7b135f.js"
 1e:"static/chunks/784-b5f46c36eff13457.js"
-1f:"static/chunks/app/library/yunnan/%5Bid%5D/page-7ef723ad8dfda808.js"
+1f:"static/chunks/app/library/yunnan/%5Bid%5D/page-2933619cb0adcff1.js"
 20:I[65587,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","5489","$1a","2032","$1b","4544","$1c","7279","$1d","784","$1e","8308","$1f"],""]
 21:"YunnanAssetViewer"
 22:I[60629,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","5489","$1a","2032","$1b","4544","$1c","7279","$1d","784","$1e","8308","$1f"],"$21"]
@@ -28,7 +28,7 @@
 2f:I[30887,[],"$2e"]
 30:"$Sreact.suspense"
 31:I[60214,[],"IconMark"]
-:HL["/wenhua-xunji-demo/_next/static/css/7175c5a4697ea9c0.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/fc9a55ab16176ae3.css","style"]
 b:X
 e:X
 e:C
@@ -36,17 +36,17 @@ e:C
 11:[["children",{"s":{"n":"id","t":"d","k":"dongba-paper","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@12","v":"$e","s":"$b"},"c":"$Q13"}]]
 f:[["children",{"s":"yunnan","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
 c:[["children",{"s":"library","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/7175c5a4697ea9c0.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳到正文"}],["$","$L5",null,{}],["$","main",null,{"id":"main","className":"shell page-content","children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$30",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"阿当达与东巴纸 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"所引资料描述纸质厚、色白。模型展示松散纤维、厚薄各异的纸样、纸边和纤维表面。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L31","3",{}]]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$b"}},"a":"$@33","u":"$@34","b":"VUe05rGxSZzjCy64FikMv"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/fc9a55ab16176ae3.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳到正文"}],["$","$L5",null,{}],["$","main",null,{"id":"main","className":"shell page-content","children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$30",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"阿当达与东巴纸 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"所引资料描述纸质厚、色白。模型展示松散纤维、厚薄各异的纸样、纸边和纤维表面。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L31","3",{}]]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$b"}},"a":"$@33","u":"$@34","b":"bOm0HOfXxWDg5h_p95Khj"}
 35:I[30887,[],"OutletBoundary"]
 :HL["/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","style"]
-:HL["/wenhua-xunji-demo/_next/static/css/c9cb01fdf19e972a.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/35cf1ec6e4997e87.css","style"]
 23:["$","div",null,{"children":[["$","dt",null,{"children":"尚待确认"}],["$","dd",null,{"children":"未取得可核实植物外观的参考，仅展示造纸原料纤维，不描绘植株、叶、花或果实。"}]]}]
 24:["$","div",null,{"children":[["$","dt",null,{"children":"审核与证据等级"}],["$","dd",null,{"children":["待审核"," · ","待定级"]}]]}]
 25:["$","div",null,{"children":[["$","dt",null,{"children":"版权与使用许可"}],["$","dd",null,{"children":"项目自制数字模型。引证链接指向发布机构，原图及原文依来源权利说明使用。"}]]}]
 26:["$","h3",null,{"children":"来源资料"}]
 27:["$","ul",null,{"className":"pattern-source-links","children":[["$","li","https://www.ihchina.cn/project_details/14384",{"children":[["$","a",null,{"href":"https://www.ihchina.cn/project_details/14384","target":"_blank","rel":"noreferrer","children":["纳西族东巴造纸技艺 · 国家级非遗名录",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M6 18 18 6M8 6h10v10"}]}]]}],["$","small",null,{"children":["中国非物质文化遗产网 · 中国非物质文化遗产数字博物馆",""]}]]}]]}]
 28:["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","precedence":"next"}]
-29:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/c9cb01fdf19e972a.css","precedence":"next"}]
+29:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/35cf1ec6e4997e87.css","precedence":"next"}]
 2a:["$","$L35",null,{"children":["$","$30",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
 b:300
 36:null

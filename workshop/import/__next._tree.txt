@@ -1,6 +1,6 @@
-:HL["/wenhua-xunji-demo/_next/static/css/7175c5a4697ea9c0.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/fc9a55ab16176ae3.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/d97555da749e026f.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"import","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"workshop","h":96,"c":"$Q2"}]]
-0:{"b":"VUe05rGxSZzjCy64FikMv","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"bOm0HOfXxWDg5h_p95Khj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
