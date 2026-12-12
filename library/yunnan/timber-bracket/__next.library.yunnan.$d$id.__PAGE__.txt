@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
 2:"static/chunks/5587-a8dc538170243aab.js"
 3:"static/chunks/4643-50aefc0cc16c64f2.js"
-4:"static/chunks/app/layout-d5c13f925e04ec3f.js"
+4:"static/chunks/app/layout-4d8ff56f99933520.js"
 5:I[56358,["5587","$2","4643","$3","7177","$4"],"Navigation"]
 6:"WorkspaceBackdrop"
 7:I[66430,["5587","$2","4643","$3","7177","$4"],"$6"]
@@ -13,48 +13,49 @@
 17:"static/chunks/5604-2af08e740ad621db.js"
 18:"static/chunks/6356-e284f3a8b871b3d6.js"
 19:"static/chunks/3751-2edd7ce326aa5eed.js"
-1a:"static/chunks/1074-cd198cdbe14471db.js"
+1a:"static/chunks/5489-fcbe701fff0a3598.js"
 1b:"static/chunks/2032-08b4d36822e66b1d.js"
-1c:"static/chunks/8082-2111a9166af02471.js"
-1d:"static/chunks/784-b5f46c36eff13457.js"
-1e:"static/chunks/app/library/yunnan/%5Bid%5D/page-b1f66e8dd3aca3a2.js"
-1f:I[65587,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","1074","$1a","2032","$1b","8082","$1c","784","$1d","8308","$1e"],""]
-20:"YunnanAssetViewer"
-21:I[60629,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","1074","$1a","2032","$1b","8082","$1c","784","$1d","8308","$1e"],"$20"]
-2b:"ViewportBoundary"
-2c:I[30887,[],"$2b"]
-2d:"MetadataBoundary"
-2e:I[30887,[],"$2d"]
-2f:"$Sreact.suspense"
-30:I[60214,[],"IconMark"]
+1c:"static/chunks/4544-ded54070fb7cba43.js"
+1d:"static/chunks/7279-5dae673ad848e93f.js"
+1e:"static/chunks/784-b5f46c36eff13457.js"
+1f:"static/chunks/app/library/yunnan/%5Bid%5D/page-7ef723ad8dfda808.js"
+20:I[65587,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","5489","$1a","2032","$1b","4544","$1c","7279","$1d","784","$1e","8308","$1f"],""]
+21:"YunnanAssetViewer"
+22:I[60629,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","5489","$1a","2032","$1b","4544","$1c","7279","$1d","784","$1e","8308","$1f"],"$21"]
+2c:"ViewportBoundary"
+2d:I[30887,[],"$2c"]
+2e:"MetadataBoundary"
+2f:I[30887,[],"$2e"]
+30:"$Sreact.suspense"
+31:I[60214,[],"IconMark"]
 :HL["/wenhua-xunji-demo/_next/static/css/7175c5a4697ea9c0.css","style"]
 b:X
 e:X
 e:C
-13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"needle-case-exhibit yunnan-asset","children":[["$","header",null,{"className":"needle-case-heading","children":[["$","$L1f",null,{"className":"needle-case-back","href":"/library","children":[["$","span",null,{"aria-hidden":"true","children":"←"}],"资产库"]}],["$","div",null,{"className":"needle-case-title-row","children":[["$","div",null,{"children":[["$","p",null,{"className":"needle-case-period","children":["建筑构件"," ",["$","span",null,{"aria-hidden":"true"}]," ","云南历史建筑"]}],["$","h1",null,{"children":"雀替"}]]}],["$","p",null,{"className":"needle-case-provenance","children":"参考性结构模型"}]]}]]}],["$","div",null,{"className":"yunnan-asset-layout","children":[["$","div",null,{"className":"yunnan-asset-main","children":["$","$L21",null,{"asset":{"rights":"项目自制数字模型。引证链接指向发布机构，原图及原文依来源权利说明使用。","id":"timber-bracket","title":"雀替","category":"建筑构件","region":"云南历史建筑","culture":"中国传统木构建筑","period":null,"modelType":"参考性结构模型","background":"雀替见于传统木构中。云南历史建筑保护资料将其列为可识别、记录的构件。","morphology":"设置于梁枋与柱交接处，上承梁枋并在柱两侧逐渐收束。作为构件可以同时承担装饰和承托作用。","use":"用柱、梁、雀替和榫头的拆解关系提示构件位置与传力方向。","method":"曲线轮廓生成带厚度的木件，横梁、柱头、榫卯和雕层分开建模。","assumptions":"选用代表性的安装示意和简化榫接。具体雕纹和木件比例由本模型设计。","unknown":"未指定云南某栋建筑或确定原构件尺寸。雀替在多地传统木构中使用。","sources":[{"title":"云南省历史建筑保护利用导则附录","institution":"云南省住房和城乡建设厅","url":"https://zfcxjst.yn.gov.cn/ewebeditor/uploadfile/20231023095714380.pdf"},{"title":"中国建筑与建筑文化展示厅","institution":"同济大学博物馆","url":"https://museum.tongji.edu.cn/zgjzyjzwhzst/list.htm"}],"reviewStatus":"pending","grade":null}}]}],["$","aside",null,{"className":"yunnan-archive","aria-labelledby":"yunnan-dossier","children":[["$","h2",null,{"id":"yunnan-dossier","tabIndex":-1,"children":"文化档案"}],["$","dl",null,{"children":[["$","div",null,{"children":[["$","dt",null,{"children":"地区与文化"}],["$","dd",null,{"children":["云南历史建筑"," · ","中国传统木构建筑"]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"历史时期"}],["$","dd",null,{"children":"待核或未定"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"文化背景"}],["$","dd",null,{"children":"雀替见于传统木构中。云南历史建筑保护资料将其列为可识别、记录的构件。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"形态特征"}],["$","dd",null,{"children":"设置于梁枋与柱交接处，上承梁枋并在柱两侧逐渐收束。作为构件可以同时承担装饰和承托作用。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"制作或使用"}],["$","dd",null,{"children":"用柱、梁、雀替和榫头的拆解关系提示构件位置与传力方向。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"数字化方法"}],["$","dd",null,{"children":"曲线轮廓生成带厚度的木件，横梁、柱头、榫卯和雕层分开建模。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"建模假设"}],["$","dd",null,{"children":"选用代表性的安装示意和简化榫接。具体雕纹和木件比例由本模型设计。"}]]}],"$L22","$L23","$L24"]}],"$L25","$L26"]}]]}],false,"$undefined"]}],["$L27","$L28"],"$L29"]}],"p":"$@2a","v":null,"s":"$b"}}]]
+13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"needle-case-exhibit yunnan-asset","children":[["$","header",null,{"className":"needle-case-heading","children":[["$","$L20",null,{"className":"needle-case-back","href":"/library","children":[["$","span",null,{"aria-hidden":"true","children":"←"}],"资产库"]}],["$","div",null,{"className":"needle-case-title-row","children":[["$","div",null,{"children":[["$","p",null,{"className":"needle-case-period","children":["建筑构件"," ",["$","span",null,{"aria-hidden":"true"}]," ","云南历史建筑"]}],["$","h1",null,{"children":"雀替"}]]}],["$","p",null,{"className":"needle-case-provenance","children":"参考性结构模型"}]]}]]}],["$","div",null,{"className":"yunnan-asset-layout","children":[["$","div",null,{"className":"yunnan-asset-main","children":["$","$L22",null,{"asset":{"rights":"项目自制数字模型。引证链接指向发布机构，原图及原文依来源权利说明使用。","id":"timber-bracket","title":"雀替","category":"建筑构件","region":"云南历史建筑","culture":"中国传统木构建筑","period":null,"modelType":"参考性结构模型","background":"雀替见于传统木构中。云南历史建筑保护资料将其列为可识别、记录的构件。","morphology":"设置于梁枋与柱交接处，上承梁枋并在柱两侧逐渐收束。作为构件可以同时承担装饰和承托作用。","use":"用柱、梁、雀替和榫头的拆解关系提示构件位置与传力方向。","method":"曲线轮廓生成带厚度的木件，横梁、柱头、榫卯和雕层分开建模。","assumptions":"选用代表性的安装示意和简化榫接。具体雕纹和木件比例由本模型设计。","unknown":"未指定云南某栋建筑或确定原构件尺寸。雀替在多地传统木构中使用。","sources":[{"title":"云南省历史建筑保护利用导则附录","institution":"云南省住房和城乡建设厅","url":"https://zfcxjst.yn.gov.cn/ewebeditor/uploadfile/20231023095714380.pdf"},{"title":"中国建筑与建筑文化展示厅","institution":"同济大学博物馆","url":"https://museum.tongji.edu.cn/zgjzyjzwhzst/list.htm"}],"reviewStatus":"pending","grade":null}}]}],["$","aside",null,{"className":"yunnan-archive","aria-labelledby":"yunnan-dossier","children":[["$","h2",null,{"id":"yunnan-dossier","tabIndex":-1,"children":"文化档案"}],["$","dl",null,{"children":[["$","div",null,{"children":[["$","dt",null,{"children":"地区与文化"}],["$","dd",null,{"children":["云南历史建筑"," · ","中国传统木构建筑"]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"历史时期"}],["$","dd",null,{"children":"待核或未定"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"文化背景"}],["$","dd",null,{"children":"雀替见于传统木构中。云南历史建筑保护资料将其列为可识别、记录的构件。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"形态特征"}],["$","dd",null,{"children":"设置于梁枋与柱交接处，上承梁枋并在柱两侧逐渐收束。作为构件可以同时承担装饰和承托作用。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"制作或使用"}],["$","dd",null,{"children":"用柱、梁、雀替和榫头的拆解关系提示构件位置与传力方向。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"数字化方法"}],["$","dd",null,{"children":"曲线轮廓生成带厚度的木件，横梁、柱头、榫卯和雕层分开建模。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"建模假设"}],["$","dd",null,{"children":"选用代表性的安装示意和简化榫接。具体雕纹和木件比例由本模型设计。"}]]}],"$L23","$L24","$L25"]}],"$L26","$L27"]}]]}],false,"$undefined"]}],["$L28","$L29"],"$L2a"]}],"p":"$@2b","v":null,"s":"$b"}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"timber-bracket","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@12","v":"$e","s":"$b"},"c":"$Q13"}]]
 f:[["children",{"s":"yunnan","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
 c:[["children",{"s":"library","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/7175c5a4697ea9c0.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳到正文"}],["$","$L5",null,{}],["$","main",null,{"id":"main","className":"shell page-content","children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"雀替 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"设置于梁枋与柱交接处，上承梁枋并在柱两侧逐渐收束。作为构件可以同时承担装饰和承托作用。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L30","3",{}]]}]}],null]}],null]}],"p":"$@31","v":null,"s":"$b"}},"a":"$@32","u":"$@33","b":"yysJZAX3zYRUdVW831huT"}
-34:I[30887,[],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/7175c5a4697ea9c0.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳到正文"}],["$","$L5",null,{}],["$","main",null,{"id":"main","className":"shell page-content","children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$30",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"雀替 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"设置于梁枋与柱交接处，上承梁枋并在柱两侧逐渐收束。作为构件可以同时承担装饰和承托作用。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L31","3",{}]]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$b"}},"a":"$@33","u":"$@34","b":"VUe05rGxSZzjCy64FikMv"}
+35:I[30887,[],"OutletBoundary"]
 :HL["/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","style"]
-:HL["/wenhua-xunji-demo/_next/static/css/d352e375a14e5301.css","style"]
-22:["$","div",null,{"children":[["$","dt",null,{"children":"尚待确认"}],["$","dd",null,{"children":"未指定云南某栋建筑或确定原构件尺寸。雀替在多地传统木构中使用。"}]]}]
-23:["$","div",null,{"children":[["$","dt",null,{"children":"审核与证据等级"}],["$","dd",null,{"children":["待审核"," · ","待定级"]}]]}]
-24:["$","div",null,{"children":[["$","dt",null,{"children":"版权与使用许可"}],["$","dd",null,{"children":"项目自制数字模型。引证链接指向发布机构，原图及原文依来源权利说明使用。"}]]}]
-25:["$","h3",null,{"children":"来源资料"}]
-26:["$","ul",null,{"className":"pattern-source-links","children":[["$","li","https://zfcxjst.yn.gov.cn/ewebeditor/uploadfile/20231023095714380.pdf",{"children":[["$","a",null,{"href":"https://zfcxjst.yn.gov.cn/ewebeditor/uploadfile/20231023095714380.pdf","target":"_blank","rel":"noreferrer","children":["云南省历史建筑保护利用导则附录",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M6 18 18 6M8 6h10v10"}]}]]}],["$","small",null,{"children":["云南省住房和城乡建设厅",""]}]]}],["$","li","https://museum.tongji.edu.cn/zgjzyjzwhzst/list.htm",{"children":[["$","a",null,{"href":"https://museum.tongji.edu.cn/zgjzyjzwhzst/list.htm","target":"_blank","rel":"noreferrer","children":["中国建筑与建筑文化展示厅",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":"$26:props:children:0:props:children:0:props:children:1:props:children"}]]}],["$","small",null,{"children":["同济大学博物馆",""]}]]}]]}]
-27:["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","precedence":"next"}]
-28:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/d352e375a14e5301.css","precedence":"next"}]
-29:["$","$L34",null,{"children":["$","$2f",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
+:HL["/wenhua-xunji-demo/_next/static/css/c9cb01fdf19e972a.css","style"]
+23:["$","div",null,{"children":[["$","dt",null,{"children":"尚待确认"}],["$","dd",null,{"children":"未指定云南某栋建筑或确定原构件尺寸。雀替在多地传统木构中使用。"}]]}]
+24:["$","div",null,{"children":[["$","dt",null,{"children":"审核与证据等级"}],["$","dd",null,{"children":["待审核"," · ","待定级"]}]]}]
+25:["$","div",null,{"children":[["$","dt",null,{"children":"版权与使用许可"}],["$","dd",null,{"children":"项目自制数字模型。引证链接指向发布机构，原图及原文依来源权利说明使用。"}]]}]
+26:["$","h3",null,{"children":"来源资料"}]
+27:["$","ul",null,{"className":"pattern-source-links","children":[["$","li","https://zfcxjst.yn.gov.cn/ewebeditor/uploadfile/20231023095714380.pdf",{"children":[["$","a",null,{"href":"https://zfcxjst.yn.gov.cn/ewebeditor/uploadfile/20231023095714380.pdf","target":"_blank","rel":"noreferrer","children":["云南省历史建筑保护利用导则附录",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M6 18 18 6M8 6h10v10"}]}]]}],["$","small",null,{"children":["云南省住房和城乡建设厅",""]}]]}],["$","li","https://museum.tongji.edu.cn/zgjzyjzwhzst/list.htm",{"children":[["$","a",null,{"href":"https://museum.tongji.edu.cn/zgjzyjzwhzst/list.htm","target":"_blank","rel":"noreferrer","children":["中国建筑与建筑文化展示厅",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":"$27:props:children:0:props:children:0:props:children:1:props:children"}]]}],["$","small",null,{"children":["同济大学博物馆",""]}]]}]]}]
+28:["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","precedence":"next"}]
+29:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/c9cb01fdf19e972a.css","precedence":"next"}]
+2a:["$","$L35",null,{"children":["$","$30",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
 b:300
-35:null
-33:true
+36:null
+34:true
 b:C
-32:0
+33:0
 12:"$undefined"
 10:"$undefined"
 d:"$undefined"
 a:"$undefined"
-31:"$undefined"
-2a:"$undefined"
+32:"$undefined"
+2b:"$undefined"

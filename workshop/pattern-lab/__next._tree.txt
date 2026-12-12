@@ -1,7 +1,7 @@
 :HL["/wenhua-xunji-demo/_next/static/css/7175c5a4697ea9c0.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/ec3341fbc17a5b3a.css","style"]
-:HL["/wenhua-xunji-demo/_next/static/css/d352e375a14e5301.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/c9cb01fdf19e972a.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"pattern-lab","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"workshop","h":96,"c":"$Q2"}]]
-0:{"b":"yysJZAX3zYRUdVW831huT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"VUe05rGxSZzjCy64FikMv","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
