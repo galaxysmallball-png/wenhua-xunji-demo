@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
 2:"static/chunks/5587-a8dc538170243aab.js"
 3:"static/chunks/4643-50aefc0cc16c64f2.js"
-4:"static/chunks/app/layout-7611b4e9c796a64c.js"
+4:"static/chunks/app/layout-abdabab0288a82ca.js"
 5:I[56358,["5587","$2","4643","$3","7177","$4"],"Navigation"]
 6:"WorkspaceBackdrop"
 7:I[66430,["5587","$2","4643","$3","7177","$4"],"$6"]
@@ -14,53 +14,52 @@
 18:"static/chunks/6356-e284f3a8b871b3d6.js"
 19:"static/chunks/3751-2edd7ce326aa5eed.js"
 1a:"static/chunks/5489-fcbe701fff0a3598.js"
-1b:"static/chunks/2032-08b4d36822e66b1d.js"
-1c:"static/chunks/160-d94cc93349d045d7.js"
-1d:"static/chunks/4544-ded54070fb7cba43.js"
-1e:"static/chunks/1175-44b9310e01998a00.js"
-1f:"static/chunks/571-40cadc4392701ba3.js"
-20:"static/chunks/7337-a75b0bfb797b7142.js"
-21:"static/chunks/app/library/yunnan/%5Bid%5D/page-c316be0780503b33.js"
-22:I[65587,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","5489","$1a","2032","$1b","160","$1c","4544","$1d","1175","$1e","571","$1f","7337","$20","8308","$21"],""]
-23:"TextilePatternViewer"
-24:I[65238,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","5489","$1a","2032","$1b","160","$1c","4544","$1d","1175","$1e","571","$1f","7337","$20","8308","$21"],"$23"]
-2e:"ViewportBoundary"
-2f:I[30887,[],"$2e"]
-30:"MetadataBoundary"
-31:I[30887,[],"$30"]
-32:"$Sreact.suspense"
-33:I[60214,[],"IconMark"]
-:HL["/wenhua-xunji-demo/_next/static/css/fc9a55ab16176ae3.css","style"]
+1b:"static/chunks/6865-a0511dcfa3711acb.js"
+1c:"static/chunks/4804-632417a2d890cf06.js"
+1d:"static/chunks/1175-44b9310e01998a00.js"
+1e:"static/chunks/571-b6d68f973ec61e4f.js"
+1f:"static/chunks/2082-e1405fdc3eb5ee53.js"
+20:"static/chunks/app/library/yunnan/%5Bid%5D/page-9f53222fd71d8e4d.js"
+21:I[65587,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","5489","$1a","6865","$1b","4804","$1c","1175","$1d","571","$1e","2082","$1f","8308","$20"],""]
+22:"TextilePatternViewer"
+23:I[65238,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","5489","$1a","6865","$1b","4804","$1c","1175","$1d","571","$1e","2082","$1f","8308","$20"],"$22"]
+2d:"ViewportBoundary"
+2e:I[30887,[],"$2d"]
+2f:"MetadataBoundary"
+30:I[30887,[],"$2f"]
+31:"$Sreact.suspense"
+32:I[60214,[],"IconMark"]
+:HL["/wenhua-xunji-demo/_next/static/css/e0c3dce2b668786d.css","style"]
 b:X
 e:X
 e:C
-13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"needle-case-exhibit yunnan-asset","children":[["$","header",null,{"className":"needle-case-heading","children":[["$","$L22",null,{"className":"needle-case-back","href":"/library","children":[["$","span",null,{"aria-hidden":"true","children":"←"}],"资产库"]}],["$","div",null,{"className":"needle-case-title-row","children":[["$","div",null,{"children":[["$","p",null,{"className":"needle-case-period","children":["传统纹样"," ",["$","span",null,{"aria-hidden":"true"}]," ","云南昆明呈贡 · 小松山"]}],["$","h1",null,{"children":"鹰面放射三角纹"}]]}],["$","p",null,{"className":"needle-case-provenance","children":"织物数字艺术转译"}]]}]]}],["$","div",null,{"className":"yunnan-asset-layout","children":[["$","div",null,{"className":"yunnan-asset-main","children":["$","$L24",null,{"id":"eagle-radial","title":"鹰面放射三角纹"}]}],["$","aside",null,{"className":"yunnan-archive","aria-labelledby":"yunnan-dossier","children":[["$","h2",null,{"id":"yunnan-dossier","tabIndex":-1,"children":"文化档案"}],["$","dl",null,{"children":[["$","div",null,{"children":[["$","dt",null,{"children":"地区与文化"}],["$","dd",null,{"children":["云南昆明呈贡 · 小松山"," · ","古滇青铜扣饰"]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"历史时期"}],["$","dd",null,{"children":"西汉"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"文化背景"}],["$","dd",null,{"children":"圆形动物面扣饰是滇文化青铜扣饰中的一个门类。小松山出土例以中央鹰面和放射状几何纹相配。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"形态特征"}],["$","dd",null,{"children":"圆眼向外凸起，喙呈突出的三角形。鹰面内外分置弦纹，放射三角带位于外侧两组弦线之间。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"制作或使用"}],["$","dd",null,{"children":"资料将其定名为铜扣饰。此处截取正面装饰结构作为纹样研究对象。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"数字化方法"}],["$","dd",null,{"children":"提取数字模型中的鹰面、弦纹与放射三角轮廓，映射到同一块双面织物。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"展示设计"}],["$","dd",null,{"children":"保留鹰面、内外弦纹及放射三角的原有排列。布料、配色、经纬纹理和布边纹带为当代数字艺术转译。所引资料记录的是青铜扣饰。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"尚待确认"}],["$","dd",null,{"children":"背部扣具具体形制与局部尺寸未在所用资料中核定。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"审核与证据等级"}],["$","dd",null,{"children":["待审核"," · ","待定级"]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"版权与使用许可"}],["$","dd",null,{"children":"项目自制数字模型。引证链接指向发布机构，原图及原文依来源权利说明使用。"}]]}]]}],["$","h3",null,{"children":"来源资料"}],["$","ul",null,{"className":"pattern-source-links","children":[["$","li","https://m.kmmuseum.com/info.asp?id=2400",{"children":[["$","a",null,{"href":"https://m.kmmuseum.com/info.asp?id=2400","target":"_blank","rel":"noreferrer","children":["小松山鹰嘴形铜扣饰 · 馆藏介绍",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":"$L25"}]]}],"$L26"]}],"$L27"]}]]}]]}],"$undefined","$L28"]}],["$L29","$L2a","$L2b"],"$L2c"]}],"p":"$@2d","v":null,"s":"$b"}}]]
+13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"needle-case-exhibit yunnan-asset","children":[["$","header",null,{"className":"needle-case-heading","children":[["$","$L21",null,{"className":"needle-case-back","href":"/library","children":[["$","span",null,{"aria-hidden":"true","children":"←"}],"资产库"]}],["$","div",null,{"className":"needle-case-title-row","children":[["$","div",null,{"children":[["$","p",null,{"className":"needle-case-period","children":["传统纹样"," ",["$","span",null,{"aria-hidden":"true"}]," ","云南昆明呈贡 · 小松山"]}],["$","h1",null,{"children":"鹰面放射三角纹"}]]}],["$","p",null,{"className":"needle-case-provenance","children":"织物数字艺术转译"}]]}]]}],["$","div",null,{"className":"yunnan-asset-layout","children":[["$","div",null,{"className":"yunnan-asset-main","children":["$","$L23",null,{"id":"eagle-radial","title":"鹰面放射三角纹"}]}],["$","aside",null,{"className":"yunnan-archive","aria-labelledby":"yunnan-dossier","children":[["$","h2",null,{"id":"yunnan-dossier","tabIndex":-1,"children":"文化档案"}],["$","dl",null,{"children":[["$","div",null,{"children":[["$","dt",null,{"children":"地区与文化"}],["$","dd",null,{"children":["云南昆明呈贡 · 小松山"," · ","古滇青铜扣饰"]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"历史时期"}],["$","dd",null,{"children":"西汉"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"文化背景"}],["$","dd",null,{"children":"圆形动物面扣饰是滇文化青铜扣饰中的一个门类。小松山出土例以中央鹰面和放射状几何纹相配。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"形态特征"}],["$","dd",null,{"children":"圆眼向外凸起，喙呈突出的三角形。鹰面内外分置弦纹，放射三角带位于外侧两组弦线之间。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"制作或使用"}],["$","dd",null,{"children":"资料将其定名为铜扣饰。此处截取正面装饰结构作为纹样研究对象，以平面与微弯织物作为载体呈现。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"数字化方法"}],["$","dd",null,{"children":"提取数字模型中的鹰面、弦纹与放射三角轮廓，映射到同一块双面织物。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"展示设计"}],["$","dd",null,{"children":"保留鹰面、内外弦纹及放射三角的原有排列。布料、配色、经纬纹理和布边纹带为当代数字艺术转译。所引资料记录的是青铜扣饰。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"尚待确认"}],["$","dd",null,{"children":"背部扣具具体形制与局部尺寸未在所用资料中核定。"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"审核与证据等级"}],["$","dd",null,{"children":["待审核"," · ","待定级"]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"版权与使用许可"}],["$","dd",null,{"children":"项目自制数字模型。引证链接指向发布机构，原图及原文依来源权利说明使用。"}]]}]]}],["$","h3",null,{"children":"来源资料"}],["$","ul",null,{"className":"pattern-source-links","children":[["$","li","https://m.kmmuseum.com/info.asp?id=2400",{"children":[["$","a",null,{"href":"https://m.kmmuseum.com/info.asp?id=2400","target":"_blank","rel":"noreferrer","children":["小松山鹰嘴形铜扣饰 · 馆藏介绍",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":"$L24"}]]}],"$L25"]}],"$L26"]}]]}]]}],"$undefined","$L27"]}],["$L28","$L29","$L2a"],"$L2b"]}],"p":"$@2c","v":null,"s":"$b"}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"eagle-radial","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@12","v":"$e","s":"$b"},"c":"$Q13"}]]
 f:[["children",{"s":"yunnan","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
 c:[["children",{"s":"library","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/fc9a55ab16176ae3.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳到正文"}],["$","$L5",null,{}],["$","main",null,{"id":"main","className":"shell page-content","children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L31",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$32",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"鹰面放射三角纹 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"圆眼向外凸起，喙呈突出的三角形。鹰面内外分置弦纹，放射三角带位于外侧两组弦线之间。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L33","3",{}]]}]}],null]}],null]}],"p":"$@34","v":null,"s":"$b"}},"a":"$@35","u":"$@36","b":"4_k19iNxjAQb6UBDri7uw"}
-37:"CommercialMockup"
-38:I[11409,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","5489","$1a","2032","$1b","160","$1c","4544","$1d","1175","$1e","571","$1f","7337","$20","8308","$21"],"$37"]
-39:I[30887,[],"OutletBoundary"]
-:HL["/wenhua-xunji-demo/_next/static/css/962dd0ec377127e5.css","style"]
-:HL["/wenhua-xunji-demo/_next/static/css/8b5a2aa0980740db.css","style"]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/e0c3dce2b668786d.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip-link","children":"跳到正文"}],["$","$L5",null,{}],["$","main",null,{"id":"main","className":"shell page-content","children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L30",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$31",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"鹰面放射三角纹 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"圆眼向外凸起，喙呈突出的三角形。鹰面内外分置弦纹，放射三角带位于外侧两组弦线之间。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L32","3",{}]]}]}],null]}],null]}],"p":"$@33","v":null,"s":"$b"}},"a":"$@34","u":"$@35","b":"FMsLimnxRMVIAFh7-hNxo"}
+36:"CommercialMockup"
+37:I[11409,["7388","$14","8441","$15","6295","$16","5587","$2","5604","$17","6356","$18","3751","$19","5489","$1a","6865","$1b","4804","$1c","1175","$1d","571","$1e","2082","$1f","8308","$20"],"$36"]
+38:I[30887,[],"OutletBoundary"]
+:HL["/wenhua-xunji-demo/_next/static/css/9d683f9f338fda34.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/507fc8c205131b51.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/170bfbe904f119a1.css","style"]
-25:["$","path",null,{"d":"M6 18 18 6M8 6h10v10"}]
-26:["$","small",null,{"children":["昆明市博物馆"," · 西汉"]}]
-27:["$","li","https://www.kmmuseum.com/wap/info.asp?id=2339",{"children":[["$","a",null,{"href":"https://www.kmmuseum.com/wap/info.asp?id=2339","target":"_blank","rel":"noreferrer","children":["滇文化青铜扣饰（一）",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":"$25"}]]}],["$","small",null,{"children":["昆明市博物馆",""]}]]}]
-28:["$","$L38",null,{"id":"eagle-radial","title":"鹰面放射三角纹"}]
-29:["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/962dd0ec377127e5.css","precedence":"next"}]
-2a:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/8b5a2aa0980740db.css","precedence":"next"}]
-2b:["$","link","2",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/170bfbe904f119a1.css","precedence":"next"}]
-2c:["$","$L39",null,{"children":["$","$32",null,{"name":"Next.MetadataOutlet","children":"$@3a"}]}]
+24:["$","path",null,{"d":"M6 18 18 6M8 6h10v10"}]
+25:["$","small",null,{"children":["昆明市博物馆"," · 西汉"]}]
+26:["$","li","https://www.kmmuseum.com/wap/info.asp?id=2339",{"children":[["$","a",null,{"href":"https://www.kmmuseum.com/wap/info.asp?id=2339","target":"_blank","rel":"noreferrer","children":["滇文化青铜扣饰（一）",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":"$24"}]]}],["$","small",null,{"children":["昆明市博物馆",""]}]]}]
+27:["$","$L37",null,{"id":"eagle-radial","title":"鹰面放射三角纹"}]
+28:["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/9d683f9f338fda34.css","precedence":"next"}]
+29:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/507fc8c205131b51.css","precedence":"next"}]
+2a:["$","link","2",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/170bfbe904f119a1.css","precedence":"next"}]
+2b:["$","$L38",null,{"children":["$","$31",null,{"name":"Next.MetadataOutlet","children":"$@39"}]}]
 b:300
-3a:null
-36:true
+39:null
+35:true
 b:C
-35:0
+34:0
 12:"$undefined"
 10:"$undefined"
 d:"$undefined"
 a:"$undefined"
-34:"$undefined"
-2d:"$undefined"
+33:"$undefined"
+2c:"$undefined"
