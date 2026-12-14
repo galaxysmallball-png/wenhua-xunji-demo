@@ -1,7 +1,7 @@
-:HL["/wenhua-xunji-demo/_next/static/css/712bfbed0f6cab64.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/ebfb45ed4b15525e.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/bd57c488c493ed76.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/e1b2a92530cc3782.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/38efea641573ffc4.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"resources","h":64,"c":"$Q2"}]]
-0:{"b":"YjiD7MnCvN5xf78v_ib2H","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"r7T0DAHof5msuE32YqFIe","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
