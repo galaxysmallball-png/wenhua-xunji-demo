@@ -11,13 +11,13 @@ f:"static/chunks/9d78c252-3f525a62246f0fb3.js"
 14:"static/chunks/6356-e284f3a8b871b3d6.js"
 15:"static/chunks/3751-2edd7ce326aa5eed.js"
 16:"static/chunks/7590-1d3542325ac08412.js"
-17:"static/chunks/8162-98e0f02451f3bbca.js"
+17:"static/chunks/8162-f6f43ef08efba84b.js"
 18:"static/chunks/4842-84061b5f66b5d31a.js"
 19:"static/chunks/4163-73cddb6a6c124822.js"
 1a:"static/chunks/3010-aded17c8b6477e13.js"
 1b:"static/chunks/4297-07854a068ce39aee.js"
 1c:"static/chunks/9134-d24929cb7e1c140b.js"
-1d:"static/chunks/app/library/yunnan/%5Bid%5D/page-a7a1fecdb1cd9c54.js"
+1d:"static/chunks/app/library/yunnan/%5Bid%5D/page-ad94c8072ae8ffed.js"
 1e:I[6441,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","4163","$19","3010","$1a","4297","$1b","9134","$1c","8308","$1d"],"ScrollProgress"]
 1f:I[65587,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","4163","$19","3010","$1a","4297","$1b","9134","$1c","8308","$1d"],""]
 20:I[98223,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","4163","$19","3010","$1a","4297","$1b","9134","$1c","8308","$1d"],"RareExhibit"]
@@ -39,7 +39,7 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 a:[["children",{"s":{"n":"id","t":"d","k":"ailao-langan-brocade-ramie","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
 8:[["children",{"s":"yunnan","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"library","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L2f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L31",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$32",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"哀牢·永昌阑干细布 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"《后汉书》记其花纹如绫锦，《华阳国志》以「紵」释兰干。苎麻是材料复原的起点。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L33","3",{}]]}]}],null]}],null]}],"p":"$@34","v":null,"s":"$7"}},"a":"$@35","u":"$@36","b":"_apdUAoTKaHGVppuSVc0M"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L2f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L31",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$32",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"哀牢·永昌阑干细布 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"《后汉书》记其花纹如绫锦，《华阳国志》以「紵」释兰干。苎麻是材料复原的起点。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L33","3",{}]]}]}],null]}],null]}],"p":"$@34","v":null,"s":"$7"}},"a":"$@35","u":"$@36","b":"YmYVz0IRFE0Kf9iF1Lklq"}
 37:"CommercialMockup"
 38:I[2036,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","4163","$19","3010","$1a","4297","$1b","9134","$1c","8308","$1d"],"$37"]
 39:I[30887,[],"OutletBoundary"]

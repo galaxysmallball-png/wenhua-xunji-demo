@@ -1,4 +1,4 @@
 :HL["/wenhua-xunji-demo/_next/static/css/edb473ce32515f0e.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"_apdUAoTKaHGVppuSVc0M","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"YmYVz0IRFE0Kf9iF1Lklq","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
