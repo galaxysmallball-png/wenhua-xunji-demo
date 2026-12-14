@@ -1,6 +1,6 @@
-:HL["/wenhua-xunji-demo/_next/static/css/e0c3dce2b668786d.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/b5f8574eaf92ec73.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/a87c7d24c3ec7709.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"id","t":"d","k":"yunnan-diannan-objects","s":["import","research"]},"h":96,"c":"$Q3"}]]
-1:[["children",{"s":"resources","h":96,"c":"$Q2"}]]
-0:{"b":"FMsLimnxRMVIAFh7-hNxo","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+1:[["children",{"s":"resources","h":64,"c":"$Q2"}]]
+0:{"b":"zXY6mNB9VTLJkCho5FzUQ","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
