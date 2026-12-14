@@ -16,7 +16,7 @@ f:"static/chunks/9d78c252-3f525a62246f0fb3.js"
 19:"static/chunks/4163-46676fe967b8e1e3.js"
 1a:"static/chunks/2282-83fc3c18fafa083d.js"
 1b:"static/chunks/2082-72232068df2c1a0d.js"
-1c:"static/chunks/app/library/yunnan/%5Bid%5D/page-dce54441dd034037.js"
+1c:"static/chunks/app/library/yunnan/%5Bid%5D/page-fd33d9c10a9614cc.js"
 1d:I[6441,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","4163","$19","2282","$1a","2082","$1b","8308","$1c"],"ScrollProgress"]
 1e:I[65587,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","4163","$19","2282","$1a","2082","$1b","8308","$1c"],""]
 1f:I[98223,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","4163","$19","2282","$1a","2082","$1b","8308","$1c"],"RareExhibit"]
@@ -38,7 +38,7 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 a:[["children",{"s":{"n":"id","t":"d","k":"yunnan-five-color-taohua-cloth","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
 8:[["children",{"s":"yunnan","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"library","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L2f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L31",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$32",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"滇中五彩桃花布 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"原文将五彩桃花布与女装、桶裙和孟春跳月风俗一同记载。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L33","3",{}]]}]}],null]}],null]}],"p":"$@34","v":null,"s":"$7"}},"a":"$@35","u":"$@36","b":"9UceSvo3PCqKm2JWcJEbw"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L2f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L31",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$32",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"滇中五彩桃花布 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"原文将五彩桃花布与女装、桶裙和孟春跳月风俗一同记载。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L33","3",{}]]}]}],null]}],null]}],"p":"$@34","v":null,"s":"$7"}},"a":"$@35","u":"$@36","b":"8Rm2XOG83BJ6oIo51x9GV"}
 37:"CommercialMockup"
 38:I[2036,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","4163","$19","2282","$1a","2082","$1b","8308","$1c"],"$37"]
 39:I[30887,[],"OutletBoundary"]
