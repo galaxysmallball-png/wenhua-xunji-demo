@@ -3,7 +3,7 @@
 4:I[1380,[],""]
 b:"static/chunks/5587-a8dc538170243aab.js"
 c:"static/chunks/7220-6776677ee7b614e3.js"
-d:"static/chunks/app/resources/import/page-9f3220a78caf845e.js"
+d:"static/chunks/app/resources/import/page-76d616b76cb9ccbb.js"
 e:I[65587,["5587","$b","7220","$c","4924","$d"],""]
 f:I[30887,[],"OutletBoundary"]
 10:"$Sreact.suspense"
@@ -19,7 +19,7 @@ f:I[30887,[],"OutletBoundary"]
 a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"workspace-intake-page","children":[["$","h1",null,{"children":"导入文献"}],["$","p",null,{"children":"文献导入和校验在本地工作台完成。"}],["$","$Le",null,{"href":"/resources","children":"返回古籍资源"}]]}],[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/d97555da749e026f.css","precedence":"next"}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$7"}}]]
 8:[["children",{"s":"import","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"resources","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"导入文献 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"检索古籍原文，发现文化元素，保存可追溯的数字资产。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L17","3",{}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$7"}},"a":"$@19","u":"$@1a","b":"8Rm2XOG83BJ6oIo51x9GV"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"导入文献 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"检索古籍原文，发现文化元素，保存可追溯的数字资产。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L17","3",{}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$7"}},"a":"$@19","u":"$@1a","b":"ijBG9Exoe0VmwyMvV40Zu"}
 11:null
 1a:true
 7:300
