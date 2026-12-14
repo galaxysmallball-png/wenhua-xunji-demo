@@ -1,6 +1,6 @@
-:HL["/wenhua-xunji-demo/_next/static/css/c2c8a1aafcb6ea55.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/edb473ce32515f0e.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/1e57801166167117.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"standing-deer-needle-case","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"exhibits","h":64,"c":"$Q2"}]]
-0:{"b":"ijBG9Exoe0VmwyMvV40Zu","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"_apdUAoTKaHGVppuSVc0M","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

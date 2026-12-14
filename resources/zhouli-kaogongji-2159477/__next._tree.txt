@@ -1,6 +1,6 @@
-:HL["/wenhua-xunji-demo/_next/static/css/c2c8a1aafcb6ea55.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/edb473ce32515f0e.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/a87c7d24c3ec7709.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"id","t":"d","k":"zhouli-kaogongji-2159477","s":["import","research"]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"resources","h":64,"c":"$Q2"}]]
-0:{"b":"ijBG9Exoe0VmwyMvV40Zu","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"_apdUAoTKaHGVppuSVc0M","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

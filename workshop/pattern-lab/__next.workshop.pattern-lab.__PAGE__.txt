@@ -11,11 +11,11 @@ f:"static/chunks/5604-2af08e740ad621db.js"
 12:"static/chunks/6356-e284f3a8b871b3d6.js"
 13:"static/chunks/3751-2edd7ce326aa5eed.js"
 14:"static/chunks/2032-08b4d36822e66b1d.js"
-15:"static/chunks/8162-85067633d9598053.js"
-16:"static/chunks/4842-cad7e67686cb53a5.js"
+15:"static/chunks/8162-98e0f02451f3bbca.js"
+16:"static/chunks/4842-84061b5f66b5d31a.js"
 17:"static/chunks/4163-73cddb6a6c124822.js"
-18:"static/chunks/3010-b53e4eb819d32f3c.js"
-19:"static/chunks/app/workshop/pattern-lab/page-11d0e0d5d4164478.js"
+18:"static/chunks/3010-aded17c8b6477e13.js"
+19:"static/chunks/app/workshop/pattern-lab/page-94bacce8badbdbdc.js"
 1a:I[65587,["7388","$b","8441","$c","6295","$d","5587","$e","5604","$f","9535","$10","3796","$11","6356","$12","3751","$13","2032","$14","8162","$15","4842","$16","4163","$17","3010","$18","4493","$19"],""]
 1b:I[51501,["7388","$b","8441","$c","6295","$d","5587","$e","5604","$f","9535","$10","3796","$11","6356","$12","3751","$13","2032","$14","8162","$15","4842","$16","4163","$17","3010","$18","4493","$19"],"PatternLab"]
 1c:I[30887,[],"OutletBoundary"]
@@ -34,7 +34,7 @@ f:"static/chunks/5604-2af08e740ad621db.js"
 a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"needle-case-exhibit pattern-lab-page","children":[["$","header",null,{"className":"needle-case-heading","children":[["$","$L1a",null,{"className":"needle-case-back","href":"/workshop","children":[["$","span",null,{"aria-hidden":"true","children":"←"}],"数字工坊"]}],["$","div",null,{"className":"needle-case-title-row","children":[["$","div",null,{"children":[["$","p",null,{"className":"needle-case-period","children":"云南青铜纹饰与古籍织物"}],["$","h1",null,{"children":"纹样研究台"}]]}],["$","p",null,{"className":"needle-case-provenance","children":"平面与曲面观察"}]]}]]}],["$","$L1b","feathered-boat",{"initialId":"feathered-boat"}]]}],[["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/1e57801166167117.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/a62e90e1dddbe327.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/76b557274cbe70e0.css","precedence":"next"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}],"p":"$@1f","v":null,"s":"$7"}}]]
 8:[["children",{"s":"pattern-lab","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"workshop","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"云南纹样研究台 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"观察青铜纹饰与古籍织物，在平面和曲面中对照纹样与文献出处。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L24","3",{}]]}]}],null]}],null]}],"p":"$@25","v":null,"s":"$7"}},"a":"$@26","u":"$@27","b":"ijBG9Exoe0VmwyMvV40Zu"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"云南纹样研究台 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"观察青铜纹饰与古籍织物，在平面和曲面中对照纹样与文献出处。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L24","3",{}]]}]}],null]}],null]}],"p":"$@25","v":null,"s":"$7"}},"a":"$@26","u":"$@27","b":"_apdUAoTKaHGVppuSVc0M"}
 1e:null
 27:true
 7:300
