@@ -12,19 +12,19 @@ f:"static/chunks/9d78c252-3f525a62246f0fb3.js"
 15:"static/chunks/3751-2edd7ce326aa5eed.js"
 16:"static/chunks/7590-1d3542325ac08412.js"
 17:"static/chunks/8162-9f8e422c3d0c5e59.js"
-18:"static/chunks/1086-ba0f4eda05493d50.js"
+18:"static/chunks/4842-575c539893a4d3f9.js"
 19:"static/chunks/1175-f52f80a22b7481b2.js"
-1a:"static/chunks/6149-66f8edb1ff64e8f2.js"
-1b:"static/chunks/2082-bf0e5f9878c8801a.js"
-1c:"static/chunks/app/library/yunnan/%5Bid%5D/page-15d3fb4a8d526366.js"
-1d:I[6441,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","1086","$18","1175","$19","6149","$1a","2082","$1b","8308","$1c"],"ScrollProgress"]
-1e:I[65587,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","1086","$18","1175","$19","6149","$1a","2082","$1b","8308","$1c"],""]
-1f:I[98223,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","1086","$18","1175","$19","6149","$1a","2082","$1b","8308","$1c"],"RareExhibit"]
-20:I[65537,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","1086","$18","1175","$19","6149","$1a","2082","$1b","8308","$1c"],"CopyCitation"]
+1a:"static/chunks/7338-d8e9de9e631f6fa0.js"
+1b:"static/chunks/2082-72232068df2c1a0d.js"
+1c:"static/chunks/app/library/yunnan/%5Bid%5D/page-56e7d1390cd9f3d5.js"
+1d:I[6441,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","1175","$19","7338","$1a","2082","$1b","8308","$1c"],"ScrollProgress"]
+1e:I[65587,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","1175","$19","7338","$1a","2082","$1b","8308","$1c"],""]
+1f:I[98223,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","1175","$19","7338","$1a","2082","$1b","8308","$1c"],"RareExhibit"]
+20:I[65537,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","1175","$19","7338","$1a","2082","$1b","8308","$1c"],"CopyCitation"]
 21:"CuratedSaveButton"
-22:I[18189,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","1086","$18","1175","$19","6149","$1a","2082","$1b","8308","$1c"],"$21"]
+22:I[18189,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","1175","$19","7338","$1a","2082","$1b","8308","$1c"],"$21"]
 23:"ProvenanceButton"
-24:I[27280,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","1086","$18","1175","$19","6149","$1a","2082","$1b","8308","$1c"],"$23"]
+24:I[27280,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","1175","$19","7338","$1a","2082","$1b","8308","$1c"],"$23"]
 2f:"ViewportBoundary"
 30:I[30887,[],"$2f"]
 31:"MetadataBoundary"
@@ -38,20 +38,20 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 a:[["children",{"s":{"n":"id","t":"d","k":"yongchang-carved-amber-chalice","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
 8:[["children",{"s":"yunnan","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"library","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L30",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L32",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$33",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"永昌削皮大琥珀雕杯 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"《滇海虞衡志》记永昌琥珀，开掘所得大如斛，削外皮可见琥珀。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L34","3",{}]]}]}],null]}],null]}],"p":"$@35","v":null,"s":"$7"}},"a":"$@36","u":"$@37","b":"zXY6mNB9VTLJkCho5FzUQ"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L30",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L32",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$33",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"永昌削皮大琥珀雕杯 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"《滇海虞衡志》记永昌琥珀，开掘所得大如斛，削外皮可见琥珀。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L34","3",{}]]}]}],null]}],null]}],"p":"$@35","v":null,"s":"$7"}},"a":"$@36","u":"$@37","b":"93pa52I6N--G-hsHZau2b"}
 38:"ArtifactApplicationShowcase"
-39:I[4077,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","1086","$18","1175","$19","6149","$1a","2082","$1b","8308","$1c"],"$38"]
+39:I[4077,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","1175","$19","7338","$1a","2082","$1b","8308","$1c"],"$38"]
 3a:I[30887,[],"OutletBoundary"]
-:HL["/wenhua-xunji-demo/_next/static/css/7188d80264ce0367.css","style"]
-:HL["/wenhua-xunji-demo/_next/static/css/0881b9868e47b342.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/1e57801166167117.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/65b67b3677393985.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/76b557274cbe70e0.css","style"]
 25:["$","div",null,{"children":[["$","dt",null,{"children":"当代应用方向"}],["$","dd",null,{"children":"香氛烛台、艺术杯具或光影陈设。"}]]}]
 26:["$","div",null,{"children":[["$","dt",null,{"children":"考据说明"}],["$","dd",null,{"children":["永昌琥珀物产"," ","配色、尺寸比例与局部纹饰细节仍待更多考古实物或地方文献互证。"]}]]}]
 27:["$","div",null,{"children":[["$","dt",null,{"children":"文献核验状态"}],["$","dd",null,{"children":["典籍实证锚定"," · ","待专家终审定级（待定级）"]}]]}]
 28:["$","div",null,{"children":[["$","dt",null,{"children":"素材与引文"}],["$","dd",null,{"children":["数字工坊复原资产与文献溯源档案。古籍原典属公有领域，电子转录与使用说明见来源文献。",["$","ul",null,{"className":"pattern-source-links","children":[["$","li","https://www.shidianguji.com/zh/book/NLG312001086705/chapter/1lihna6dsscvc",{"children":[["$","a",null,{"href":"https://www.shidianguji.com/zh/book/NLG312001086705/chapter/1lihna6dsscvc","target":"_blank","rel":"noreferrer","children":["《滇海虞衡志》卷二 · 志金石"," ",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M6 18 18 6M8 6h10v10"}]}]]}],["$","small",null,{"children":["国家图书馆藏本（识典古籍）",""]}]]}]]}]]}]]}]
 29:[["$","$L39","yongchang-carved-amber-chalice",{"id":"yongchang-carved-amber-chalice","title":"永昌削皮大琥珀雕杯"}]]
-2a:["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/7188d80264ce0367.css","precedence":"next"}]
-2b:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/0881b9868e47b342.css","precedence":"next"}]
+2a:["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/1e57801166167117.css","precedence":"next"}]
+2b:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/65b67b3677393985.css","precedence":"next"}]
 2c:["$","link","2",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/76b557274cbe70e0.css","precedence":"next"}]
 2d:["$","$L3a",null,{"children":["$","$33",null,{"name":"Next.MetadataOutlet","children":"$@3b"}]}]
 37:true

@@ -12,19 +12,19 @@ f:"static/chunks/9d78c252-3f525a62246f0fb3.js"
 15:"static/chunks/3751-2edd7ce326aa5eed.js"
 16:"static/chunks/7590-1d3542325ac08412.js"
 17:"static/chunks/8162-9f8e422c3d0c5e59.js"
-18:"static/chunks/1086-ba0f4eda05493d50.js"
+18:"static/chunks/4842-575c539893a4d3f9.js"
 19:"static/chunks/1175-f52f80a22b7481b2.js"
-1a:"static/chunks/6149-66f8edb1ff64e8f2.js"
-1b:"static/chunks/2082-bf0e5f9878c8801a.js"
-1c:"static/chunks/app/library/yunnan/%5Bid%5D/page-15d3fb4a8d526366.js"
-1d:I[6441,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","1086","$18","1175","$19","6149","$1a","2082","$1b","8308","$1c"],"ScrollProgress"]
-1e:I[65587,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","1086","$18","1175","$19","6149","$1a","2082","$1b","8308","$1c"],""]
-1f:I[98223,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","1086","$18","1175","$19","6149","$1a","2082","$1b","8308","$1c"],"RareExhibit"]
-20:I[65537,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","1086","$18","1175","$19","6149","$1a","2082","$1b","8308","$1c"],"CopyCitation"]
+1a:"static/chunks/7338-d8e9de9e631f6fa0.js"
+1b:"static/chunks/2082-72232068df2c1a0d.js"
+1c:"static/chunks/app/library/yunnan/%5Bid%5D/page-56e7d1390cd9f3d5.js"
+1d:I[6441,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","1175","$19","7338","$1a","2082","$1b","8308","$1c"],"ScrollProgress"]
+1e:I[65587,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","1175","$19","7338","$1a","2082","$1b","8308","$1c"],""]
+1f:I[98223,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","1175","$19","7338","$1a","2082","$1b","8308","$1c"],"RareExhibit"]
+20:I[65537,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","1175","$19","7338","$1a","2082","$1b","8308","$1c"],"CopyCitation"]
 21:"CuratedSaveButton"
-22:I[18189,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","1086","$18","1175","$19","6149","$1a","2082","$1b","8308","$1c"],"$21"]
+22:I[18189,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","1175","$19","7338","$1a","2082","$1b","8308","$1c"],"$21"]
 23:"ProvenanceButton"
-24:I[27280,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","1086","$18","1175","$19","6149","$1a","2082","$1b","8308","$1c"],"$23"]
+24:I[27280,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","1175","$19","7338","$1a","2082","$1b","8308","$1c"],"$23"]
 2e:"ViewportBoundary"
 2f:I[30887,[],"$2e"]
 30:"MetadataBoundary"
@@ -38,19 +38,19 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 a:[["children",{"s":{"n":"id","t":"d","k":"silkroad-nautilus-libei","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
 8:[["children",{"s":"yunnan","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"library","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L2f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L31",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$32",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"西南丝路镶金螺贝杯（蠡杯） | 文化寻迹"}],["$","meta","1",{"name":"description","content":"《蛮书》在昆仑国条记到西洱河的路程，所列物产中有蠡坯。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L33","3",{}]]}]}],null]}],null]}],"p":"$@34","v":null,"s":"$7"}},"a":"$@35","u":"$@36","b":"zXY6mNB9VTLJkCho5FzUQ"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L2f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L31",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$32",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"西南丝路镶金螺贝杯（蠡杯） | 文化寻迹"}],["$","meta","1",{"name":"description","content":"《蛮书》在昆仑国条记到西洱河的路程，所列物产中有蠡坯。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L33","3",{}]]}]}],null]}],null]}],"p":"$@34","v":null,"s":"$7"}},"a":"$@35","u":"$@36","b":"93pa52I6N--G-hsHZau2b"}
 37:"ArtifactApplicationShowcase"
-38:I[4077,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","1086","$18","1175","$19","6149","$1a","2082","$1b","8308","$1c"],"$37"]
+38:I[4077,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","1175","$19","7338","$1a","2082","$1b","8308","$1c"],"$37"]
 39:I[30887,[],"OutletBoundary"]
-:HL["/wenhua-xunji-demo/_next/static/css/7188d80264ce0367.css","style"]
-:HL["/wenhua-xunji-demo/_next/static/css/0881b9868e47b342.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/1e57801166167117.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/65b67b3677393985.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/76b557274cbe70e0.css","style"]
 25:["$","dd",null,{"children":["西南交通与珍宝"," ","蠡坯的具体物种、成杯方式和展图所示装饰均待实物佐证。"]}]
 26:["$","div",null,{"children":[["$","dt",null,{"children":"文献核验状态"}],["$","dd",null,{"children":["典籍实证锚定"," · ","待专家终审定级（待定级）"]}]]}]
 27:["$","div",null,{"children":[["$","dt",null,{"children":"素材与引文"}],["$","dd",null,{"children":["数字工坊复原资产与文献溯源档案。古籍原典属公有领域，电子转录与使用说明见来源文献。",["$","ul",null,{"className":"pattern-source-links","children":[["$","li","https://zh.wikisource.org/wiki/蠻書/卷10",{"children":[["$","a",null,{"href":"https://zh.wikisource.org/wiki/蠻書/卷10","target":"_blank","rel":"noreferrer","children":["《蠻書》卷十 · 南蠻疆界接連諸番夷國名"," ",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M6 18 18 6M8 6h10v10"}]}]]}],["$","small",null,{"children":["维基文库电子转录",""]}]]}]]}]]}]]}]
 28:[["$","$L38","silkroad-nautilus-libei",{"id":"silkroad-nautilus-libei","title":"西南丝路镶金螺贝杯（蠡杯）"}]]
-29:["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/7188d80264ce0367.css","precedence":"next"}]
-2a:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/0881b9868e47b342.css","precedence":"next"}]
+29:["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/1e57801166167117.css","precedence":"next"}]
+2a:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/65b67b3677393985.css","precedence":"next"}]
 2b:["$","link","2",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/76b557274cbe70e0.css","precedence":"next"}]
 2c:["$","$L39",null,{"children":["$","$32",null,{"name":"Next.MetadataOutlet","children":"$@3a"}]}]
 36:true
