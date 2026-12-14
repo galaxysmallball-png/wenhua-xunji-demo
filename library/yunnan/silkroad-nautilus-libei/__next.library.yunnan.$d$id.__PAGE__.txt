@@ -17,7 +17,7 @@ f:"static/chunks/9d78c252-3f525a62246f0fb3.js"
 1a:"static/chunks/3010-aded17c8b6477e13.js"
 1b:"static/chunks/4297-07854a068ce39aee.js"
 1c:"static/chunks/9134-d24929cb7e1c140b.js"
-1d:"static/chunks/app/library/yunnan/%5Bid%5D/page-ad94c8072ae8ffed.js"
+1d:"static/chunks/app/library/yunnan/%5Bid%5D/page-bdcfa5cfacf5dedc.js"
 1e:I[6441,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","4163","$19","3010","$1a","4297","$1b","9134","$1c","8308","$1d"],"ScrollProgress"]
 1f:I[65587,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","4163","$19","3010","$1a","4297","$1b","9134","$1c","8308","$1d"],""]
 20:I[98223,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","4163","$19","3010","$1a","4297","$1b","9134","$1c","8308","$1d"],"RareExhibit"]
@@ -39,12 +39,12 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 a:[["children",{"s":{"n":"id","t":"d","k":"silkroad-nautilus-libei","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
 8:[["children",{"s":"yunnan","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"library","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L31",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L33",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$34",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"西南丝路镶金螺贝杯（蠡杯） | 文化寻迹"}],["$","meta","1",{"name":"description","content":"《蛮书》在昆仑国条记到西洱河的路程，所列物产中有蠡坯。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L35","3",{}]]}]}],null]}],null]}],"p":"$@36","v":null,"s":"$7"}},"a":"$@37","u":"$@38","b":"YmYVz0IRFE0Kf9iF1Lklq"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L31",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L33",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$34",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"西南丝路镶金螺贝杯（蠡杯） | 文化寻迹"}],["$","meta","1",{"name":"description","content":"《蛮书》在昆仑国条记到西洱河的路程，所列物产中有蠡坯。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L35","3",{}]]}]}],null]}],null]}],"p":"$@36","v":null,"s":"$7"}},"a":"$@37","u":"$@38","b":"YjiD7MnCvN5xf78v_ib2H"}
 39:"ArtifactApplicationShowcase"
 3a:I[4077,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","4163","$19","3010","$1a","4297","$1b","9134","$1c","8308","$1d"],"$39"]
 3b:I[30887,[],"OutletBoundary"]
 :HL["/wenhua-xunji-demo/_next/static/css/1e57801166167117.css","style"]
-:HL["/wenhua-xunji-demo/_next/static/css/a62e90e1dddbe327.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/5d2542e4a084a60c.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/76b557274cbe70e0.css","style"]
 26:["$","dt",null,{"children":"考据说明"}]
 27:["$","dd",null,{"children":["西南交通与珍宝"," ","蠡坯的具体物种、成杯方式和展图所示装饰均待实物佐证。"]}]
@@ -52,7 +52,7 @@ a:[["children",{"s":{"n":"id","t":"d","k":"silkroad-nautilus-libei","s":[]},"h":
 29:["$","div",null,{"children":[["$","dt",null,{"children":"素材与引文"}],["$","dd",null,{"children":["数字工坊复原资产与文献溯源档案。古籍原典属公有领域，电子转录与使用说明见来源文献。",["$","ul",null,{"className":"pattern-source-links","children":[["$","li","https://zh.wikisource.org/wiki/蠻書/卷10",{"children":[["$","a",null,{"href":"https://zh.wikisource.org/wiki/蠻書/卷10","target":"_blank","rel":"noreferrer","children":["《蠻書》卷十 · 南蠻疆界接連諸番夷國名"," ",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M6 18 18 6M8 6h10v10"}]}]]}],["$","small",null,{"children":["维基文库电子转录",""]}]]}]]}]]}]]}]
 2a:[["$","$L3a","silkroad-nautilus-libei",{"id":"silkroad-nautilus-libei","title":"西南丝路镶金螺贝杯（蠡杯）"}]]
 2b:["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/1e57801166167117.css","precedence":"next"}]
-2c:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/a62e90e1dddbe327.css","precedence":"next"}]
+2c:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/5d2542e4a084a60c.css","precedence":"next"}]
 2d:["$","link","2",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/76b557274cbe70e0.css","precedence":"next"}]
 2e:["$","$L3b",null,{"children":["$","$34",null,{"name":"Next.MetadataOutlet","children":"$@3c"}]}]
 38:true

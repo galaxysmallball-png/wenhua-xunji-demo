@@ -17,7 +17,7 @@ f:"static/chunks/9d78c252-3f525a62246f0fb3.js"
 1a:"static/chunks/3010-aded17c8b6477e13.js"
 1b:"static/chunks/4297-07854a068ce39aee.js"
 1c:"static/chunks/9134-d24929cb7e1c140b.js"
-1d:"static/chunks/app/library/yunnan/%5Bid%5D/page-ad94c8072ae8ffed.js"
+1d:"static/chunks/app/library/yunnan/%5Bid%5D/page-bdcfa5cfacf5dedc.js"
 1e:I[6441,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","4163","$19","3010","$1a","4297","$1b","9134","$1c","8308","$1d"],"ScrollProgress"]
 1f:I[65587,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","4163","$19","3010","$1a","4297","$1b","9134","$1c","8308","$1d"],""]
 20:I[98223,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","4163","$19","3010","$1a","4297","$1b","9134","$1c","8308","$1d"],"RareExhibit"]
@@ -39,12 +39,12 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 a:[["children",{"s":{"n":"id","t":"d","k":"yongchang-yunzi-go-set","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
 8:[["children",{"s":"yunnan","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"library","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L32",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L34",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$35",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"永昌玛瑙紫瑛云子棋盒 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"《滇南杂志》称永昌之棋甲于天下，记玛瑙石与紫瑛石作原料，并描述滴成棋子的工艺。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L36","3",{}]]}]}],null]}],null]}],"p":"$@37","v":null,"s":"$7"}},"a":"$@38","u":"$@39","b":"YmYVz0IRFE0Kf9iF1Lklq"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L32",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L34",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$35",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"永昌玛瑙紫瑛云子棋盒 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"《滇南杂志》称永昌之棋甲于天下，记玛瑙石与紫瑛石作原料，并描述滴成棋子的工艺。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L36","3",{}]]}]}],null]}],null]}],"p":"$@37","v":null,"s":"$7"}},"a":"$@38","u":"$@39","b":"YjiD7MnCvN5xf78v_ib2H"}
 3a:"ArtifactApplicationShowcase"
 3b:I[4077,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","4163","$19","3010","$1a","4297","$1b","9134","$1c","8308","$1d"],"$3a"]
 3c:I[30887,[],"OutletBoundary"]
 :HL["/wenhua-xunji-demo/_next/static/css/1e57801166167117.css","style"]
-:HL["/wenhua-xunji-demo/_next/static/css/a62e90e1dddbe327.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/5d2542e4a084a60c.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/76b557274cbe70e0.css","style"]
 26:["$","dd",null,{"children":"依据文献形制建立 Three.js 三维模型，可连续观察几何生长、部件装配和材质变化。二维模式展示同一三维模型的整体、正面、侧面和背面定帧。"}]
 27:["$","div",null,{"children":[["$","dt",null,{"children":"当代应用方向"}],["$","dd",null,{"children":"围棋礼具、茶空间陈设或玉石琉璃饰品。"}]]}]
@@ -53,7 +53,7 @@ a:[["children",{"s":{"n":"id","t":"d","k":"yongchang-yunzi-go-set","s":[]},"h":9
 2a:["$","div",null,{"children":[["$","dt",null,{"children":"素材与引文"}],["$","dd",null,{"children":["数字工坊复原资产与文献溯源档案。古籍原典属公有领域，电子转录与使用说明见来源文献。",["$","ul",null,{"className":"pattern-source-links","children":[["$","li","https://www.shidianguji.com/zh/book/CADAL02018651/chapter/1lm54u0f5z40q",{"children":[["$","a",null,{"href":"https://www.shidianguji.com/zh/book/CADAL02018651/chapter/1lm54u0f5z40q","target":"_blank","rel":"noreferrer","children":["《滇南雜志》卷十三 · 永棋"," ",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M6 18 18 6M8 6h10v10"}]}]]}],["$","small",null,{"children":["嘉庆本电子转录（识典古籍）",""]}]]}]]}]]}]]}]
 2b:[["$","$L3b","yongchang-yunzi-go-set",{"id":"yongchang-yunzi-go-set","title":"永昌玛瑙紫瑛云子棋盒"}]]
 2c:["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/1e57801166167117.css","precedence":"next"}]
-2d:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/a62e90e1dddbe327.css","precedence":"next"}]
+2d:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/5d2542e4a084a60c.css","precedence":"next"}]
 2e:["$","link","2",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/76b557274cbe70e0.css","precedence":"next"}]
 2f:["$","$L3c",null,{"children":["$","$35",null,{"name":"Next.MetadataOutlet","children":"$@3d"}]}]
 39:true

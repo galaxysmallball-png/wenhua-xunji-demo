@@ -17,7 +17,7 @@ f:"static/chunks/9d78c252-3f525a62246f0fb3.js"
 1a:"static/chunks/3010-aded17c8b6477e13.js"
 1b:"static/chunks/4297-07854a068ce39aee.js"
 1c:"static/chunks/9134-d24929cb7e1c140b.js"
-1d:"static/chunks/app/library/yunnan/%5Bid%5D/page-ad94c8072ae8ffed.js"
+1d:"static/chunks/app/library/yunnan/%5Bid%5D/page-bdcfa5cfacf5dedc.js"
 1e:I[6441,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","4163","$19","3010","$1a","4297","$1b","9134","$1c","8308","$1d"],"ScrollProgress"]
 1f:I[65587,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","4163","$19","3010","$1a","4297","$1b","9134","$1c","8308","$1d"],""]
 20:I[98223,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","4163","$19","3010","$1a","4297","$1b","9134","$1c","8308","$1d"],"RareExhibit"]
@@ -39,19 +39,19 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 a:[["children",{"s":{"n":"id","t":"d","k":"nanzhao-zhuzi-silk-brocade","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
 8:[["children",{"s":"yunnan","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"library","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L30",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L32",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$33",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"南诏朱紫密致奇采纺丝锦 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"《蛮书》记柘蚕抽丝，并写到丝织入朱紫作上服、锦文细密奇丽。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L34","3",{}]]}]}],null]}],null]}],"p":"$@35","v":null,"s":"$7"}},"a":"$@36","u":"$@37","b":"YmYVz0IRFE0Kf9iF1Lklq"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L30",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L32",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$33",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"南诏朱紫密致奇采纺丝锦 | 文化寻迹"}],["$","meta","1",{"name":"description","content":"《蛮书》记柘蚕抽丝，并写到丝织入朱紫作上服、锦文细密奇丽。"}],["$","link","2",{"rel":"icon","href":"/wenhua-xunji-demo/workspace/seal-icon.svg"}],["$","$L34","3",{}]]}]}],null]}],null]}],"p":"$@35","v":null,"s":"$7"}},"a":"$@36","u":"$@37","b":"YjiD7MnCvN5xf78v_ib2H"}
 38:"CommercialMockup"
 39:I[2036,["7388","$d","8441","$e","6295","$f","5587","$10","5604","$11","9535","$12","3796","$13","6356","$14","3751","$15","7590","$16","8162","$17","4842","$18","4163","$19","3010","$1a","4297","$1b","9134","$1c","8308","$1d"],"$38"]
 3a:I[30887,[],"OutletBoundary"]
 :HL["/wenhua-xunji-demo/_next/static/css/1e57801166167117.css","style"]
-:HL["/wenhua-xunji-demo/_next/static/css/a62e90e1dddbe327.css","style"]
+:HL["/wenhua-xunji-demo/_next/static/css/5d2542e4a084a60c.css","style"]
 :HL["/wenhua-xunji-demo/_next/static/css/76b557274cbe70e0.css","style"]
 26:["$","div",null,{"children":[["$","dt",null,{"children":"文献核验状态"}],["$","dd",null,{"children":["典籍实证锚定"," · ","待专家终审定级（待定级）"]}]]}]
 27:["$","div",null,{"children":[["$","dt",null,{"children":"素材与引文"}],["$","dd",null,{"children":["数字工坊复原资产与文献溯源档案。古籍原典属公有领域，电子转录与使用说明见来源文献。",["$","ul",null,{"className":"pattern-source-links","children":[["$","li","https://zh.wikisource.org/wiki/蠻書/卷07",{"children":[["$","a",null,{"href":"https://zh.wikisource.org/wiki/蠻書/卷07","target":"_blank","rel":"noreferrer","children":["《蠻書》卷七 · 雲南管內物產"," ",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M6 18 18 6M8 6h10v10"}]}]]}],["$","small",null,{"children":["维基文库电子转录",""]}]]}]]}]]}]]}]
 28:["$","p",null,{"className":"rare-exhibit-actions","children":["$","$L1f",null,{"href":"/workshop/pattern-lab?pattern=nanzhao-zhuzi-silk-brocade#pattern-dossier","children":["在纹样研究台观察 ",["$","svg",null,{"aria-hidden":"true","viewBox":"0 0 24 24","width":"24","height":"24","fill":"none","stroke":"currentColor","strokeWidth":"1.55","strokeLinecap":"round","strokeLinejoin":"round","children":"$c:0:1:d:r:props:children:0:props:children:2:props:children:1:props:children:0:props:children:2:1:props:children:0:props:children:2:props:children:1:props:children:1:props:children"}]]}]}]
 29:["$","$L39",null,{"id":"nanzhao-zhuzi-silk-brocade","title":"南诏朱紫密致奇采纺丝锦"}]
 2a:["$","link","0",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/1e57801166167117.css","precedence":"next"}]
-2b:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/a62e90e1dddbe327.css","precedence":"next"}]
+2b:["$","link","1",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/5d2542e4a084a60c.css","precedence":"next"}]
 2c:["$","link","2",{"rel":"stylesheet","href":"/wenhua-xunji-demo/_next/static/css/76b557274cbe70e0.css","precedence":"next"}]
 2d:["$","$L3a",null,{"children":["$","$33",null,{"name":"Next.MetadataOutlet","children":"$@3b"}]}]
 37:true
